@@ -6,7 +6,7 @@
   "tier": "both",
   "enabled": 1,
   "lastCount": 8,
-  "lastAt": "2026-11-28T07:31:02.994Z"
+  "lastAt": "2026-11-28T15:01:21.924Z"
  },
  {
   "id": "mixer",
@@ -15,7 +15,7 @@
   "tier": "anchor",
   "enabled": 1,
   "lastCount": 158,
-  "lastAt": "2026-11-28T05:30:59.620Z"
+  "lastAt": "2026-11-28T15:01:21.924Z"
  },
  {
   "id": "goose",
@@ -24,7 +24,7 @@
   "tier": "anchor",
   "enabled": 1,
   "lastCount": 80,
-  "lastAt": "2026-11-28T13:01:15.575Z"
+  "lastAt": "2026-11-28T15:01:21.924Z"
  },
  {
   "id": "steklo",
@@ -33,15 +33,6 @@
   "tier": "anchor",
   "enabled": 1,
   "lastCount": 21,
-  "lastAt": "2026-11-28T05:30:59.620Z"
- },
- {
-  "id": "sub-vlessfo-ru",
-  "name": "sub.vlessfo.ru",
-  "url": "https://sub.vlessfo.ru/vlessforu/working_configs.txt",
-  "tier": "anchor",
-  "enabled": 1,
-  "lastCount": 123,
-  "lastAt": "2026-11-28T14:01:15.246Z"
+  "lastAt": "2026-11-28T15:01:21.924Z"
  }
 ]
