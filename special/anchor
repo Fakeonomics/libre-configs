@@ -1,10 +1,10 @@
 #profile-title: .Libere VPN | @IFakeNews
 #support-url: https://t.me/IFakeNews
 #profile-update-interval: 1
-#announce: последнее обновление : 29.11.26 01:01 МСК | перед подключением проверяйте пинг - 🕒 | не работает? обновите - ↻
-#updated: 2026-11-28T22:01:08Z
+#announce: последнее обновление : 29.11.26 01:30 МСК | перед подключением проверяйте пинг - 🕒 | не работает? обновите - ↻
+#updated: 2026-11-28T22:30:52Z
 #count: 276
-vless://12755d63-ea77-4c60-ad26-0d83ae7a2fed@nl-pool-rw-04.hpdata.click:443?flow=xtls-rprx-vision&type=tcp&security=reality&fp=firefox&sni=wargaming.net&pbk=8O5GUxAy3ZldRJKKW6WirDwVYZNGY7ZS4b1sMeE8OSw&sid=7df9182c9163d8f3#🇳🇱 .Libere VPN · Node 01
+vless://12755d63-ea77-4c60-ad26-0d83ae7a2fed@nl-pool-rw-04.hpdata.click:443?flow=xtls-rprx-vision&type=tcp&security=reality&fp=firefox&sni=wargaming.net&pbk=8O5GUxAy3ZldRJKKW6WirDwVYZNGY7ZS4b1sMeE8OSw&sid=7df9182c9163d8f3#🇬🇧 .Libere VPN · Node 01
 vless://12755d63-ea77-4c60-ad26-0d83ae7a2fed@fi-pool-rw.hpdata.click:443?flow=xtls-rprx-vision&type=tcp&security=reality&fp=firefox&sni=wargaming.net&pbk=Mxaw6zfHftkK1NBLqLKGTQ9NQjCcWSY4eHLSJGzI3Xc&sid=c28fef206ef396db#🇬🇧 .Libere VPN · Node 02
 vless://12755d63-ea77-4c60-ad26-0d83ae7a2fed@pl2r-a.hpdata.click:443?flow=xtls-rprx-vision&type=tcp&security=reality&fp=firefox&sni=wargaming.net&pbk=b6XNvGkwP3WJW5ghzP144NFhilg4YGHEZBc9kXCg1kg&sid=b41a7f2ce963d81a#🇬🇧 .Libere VPN · Node 03
 vless://b7639778-26eb-46a0-b979-c03f5beb4ebc@178.214.125.3:443?flow=xtls-rprx-vision&type=tcp&security=reality&fp=firefox&sni=cdn.tbank.ru&pbk=ZxCwJxbsZWJYYCPzeWj7_fxJMVhwh4XGfpvjmEIQjHY&sid=6172ba9cffe9c22f#🇳🇱 .Libere VPN · Node 04
