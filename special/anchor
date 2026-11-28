@@ -1,8 +1,8 @@
 #profile-title: .Libere VPN | @IFakeNews
 #support-url: https://t.me/IFakeNews
 #profile-update-interval: 1
-#announce: последнее обновление : 28.11.26 23:01 МСК | перед подключением проверяйте пинг - 🕒 | не работает? обновите - ↻
-#updated: 2026-11-28T20:01:07Z
+#announce: последнее обновление : 28.11.26 23:30 МСК | перед подключением проверяйте пинг - 🕒 | не работает? обновите - ↻
+#updated: 2026-11-28T20:30:54Z
 #count: 268
 vless://f4b08bf1-d9bd-4755-aa88-ba922282c608@37.18.14.25:18442?flow=xtls-rprx-vision&type=tcp&headerType=none&security=reality&fp=firefox&sni=sbmicro731.alexdjane.am&pbk=qcQLgmXcaZnmi6G19qfREf1_vj-f05z8CVW0q8-4vyQ&sid=fdf358c631f381c3#🇷🇺 .Libere VPN · Node 01
 hysteria2://gedVLrr9_QweVH_nJbuLDfst_SK69XwbtDo8Yfu7@5.182.226.124:443?sni=5.182.226.124&alpn=h3&insecure=0#🇷🇺 .Libere VPN · Node 02
@@ -10,7 +10,7 @@ vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@nl.alpheratzz.org:8443?encryption=n
 vless://f4b08bf1-d9bd-4755-aa88-ba922282c608@37.18.14.25:18442?flow=xtls-rprx-vision&type=tcp&headerType=none&security=reality&fp=firefox&sni=sbmicro731.alexdjane.am&pbk=qcQLgmXcaZnmi6G19qfREf1_vj-f05z8CVW0q8-4vyQ&sid=fdf358c631f381c3#🇷🇺 .Libere VPN · Node 04
 hysteria2://cc84e386-b814-4cc8-bef1-a0732da9a6b3@201.4.100.25:5443?sni=betmenvpn.store&alpn=h3&insecure=0#🇧🇷 .Libere VPN · Node 05
 vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@196.198.111.189:8443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=usr-6b09ce88-api-v3.alcors.net&fp=firefox&type=tcp#🇸🇨 .Libere VPN · Node 06
-vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@196.198.111.181:8443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=usr-6b09ce88-api-v3.alcors.net&fp=firefox&type=tcp#🇰🇿 .Libere VPN · Node 07
+vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@196.198.111.181:8443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=usr-6b09ce88-api-v3.alcors.net&fp=firefox&type=tcp#🇸🇨 .Libere VPN · Node 07
 vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@196.198.111.173:8443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=usr-6b09ce88-api-v3.alcors.net&alpn=h2%2Chttp%2F1.1&fp=firefox&type=tcp#🇸🇨 .Libere VPN · Node 08
 vless://5b20b66b-5e7e-4c00-a3b0-ce5de8611c4d@185.18.250.2:443?encryption=none&security=tls&sni=worker3.simax49258.workers.dev&fp=firefox&type=ws&host=&path=%2F6q9UJmS2CckAEFb1%3Fed%3D2560#🇪🇸 .Libere VPN · Node 09
 vless://d1ec39e3-ad7b-4b65-9f65-813696f9a04e@94.184.39.162:15470?encryption=mlkem768x25519plus.native.0rtt.zxPnV8JfYCCBaYEMhAz0LUK2vVHy4JlbyNoQGAL_zFE&type=tcp&security=none#🇮🇷 .Libere VPN · Node 10
