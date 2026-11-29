@@ -50,8 +50,8 @@
   "url": "https://raw.githubusercontent.com/h84509253-netizen/vpnparser/main/all_base64.txt",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 0,
-  "lastAt": "2026-11-29T18:02:21.688Z"
+  "lastCount": 22,
+  "lastAt": "2026-11-29T18:21:09.847Z"
  },
  {
   "id": "gidroksi-fun",
@@ -59,7 +59,7 @@
   "url": "https://gidroksi.fun/free",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 0,
-  "lastAt": "2026-11-29T18:04:52.809Z"
+  "lastCount": 9,
+  "lastAt": "2026-11-29T18:21:09.847Z"
  }
 ]
