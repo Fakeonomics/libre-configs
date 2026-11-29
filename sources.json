@@ -32,8 +32,8 @@
   "url": "https://raw.githubusercontent.com/OceaniaVPN/StekloVPN/refs/heads/main/configs/okeania_auto.txt",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 11,
-  "lastAt": "2026-11-29T17:01:13.958Z"
+  "lastCount": 12,
+  "lastAt": "2026-11-29T20:39:07.351Z"
  },
  {
   "id": "sub-vlessfo-ru",
@@ -68,8 +68,8 @@
   "url": "https://v2keys.aeryxvpn.workers.dev",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 16,
-  "lastAt": "2026-11-29T20:31:57.777Z"
+  "lastCount": 19,
+  "lastAt": "2026-11-29T20:39:07.351Z"
  },
  {
   "id": "raw-githubusercontent-co",
