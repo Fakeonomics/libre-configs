@@ -1,14 +1,5 @@
 [
  {
-  "id": "haven",
-  "name": "HavenVPN",
-  "url": "https://raw.githubusercontent.com/s0ulcoil/HavenVPN/refs/heads/main/Haven",
-  "tier": "both",
-  "enabled": 1,
-  "lastCount": 16,
-  "lastAt": "2026-11-29T20:36:49.529Z"
- },
- {
   "id": "mixer",
   "name": "Mixer",
   "url": "https://raw.githubusercontent.com/PizdukMod/PizdukVPN/refs/heads/main/Mixer",
