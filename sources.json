@@ -46,7 +46,7 @@
  },
  {
   "id": "raw-githubusercontent-",
-  "name": "raw.githubusercontent.com",
+  "name": "vpnparser",
   "url": "https://raw.githubusercontent.com/h84509253-netizen/vpnparser/main/all_base64.txt",
   "tier": "anchor",
   "enabled": 1,
@@ -73,7 +73,7 @@
  },
  {
   "id": "raw-githubusercontent-co",
-  "name": "raw.githubusercontent.com",
+  "name": "vpnparser",
   "url": "https://raw.githubusercontent.com/s0oulcoil/HavenVPN/refs/heads/main/Haven",
   "tier": "anchor",
   "enabled": 1,
