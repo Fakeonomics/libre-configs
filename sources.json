@@ -52,5 +52,12 @@
   "enabled": 1,
   "lastCount": 0,
   "lastAt": "2026-11-29T18:02:21.688Z"
+ },
+ {
+  "id": "gidroksi-fun",
+  "name": "gidroksi.fun",
+  "url": "https://gidroksi.fun/free",
+  "tier": "both",
+  "enabled": 1
  }
 ]
