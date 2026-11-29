@@ -34,5 +34,12 @@
   "enabled": 1,
   "lastCount": 11,
   "lastAt": "2026-11-29T17:01:13.958Z"
+ },
+ {
+  "id": "sub-vlessfo-ru",
+  "name": "sub.vlessfo.ru",
+  "url": "https://sub.vlessfo.ru/vlessforu/working_configs.txt",
+  "tier": "anchor",
+  "enabled": 1
  }
 ]
