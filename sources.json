@@ -72,8 +72,8 @@
   "lastAt": "2026-11-29T20:39:07.351Z"
  },
  {
-  "id": "raw-githubusercontent-co",
-  "name": "vpnparser",
+  "id": "havenvpn",
+  "name": "HavenVPN",
   "url": "https://raw.githubusercontent.com/s0oulcoil/HavenVPN/refs/heads/main/Haven",
   "tier": "anchor",
   "enabled": 1,
