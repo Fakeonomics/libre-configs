@@ -5,8 +5,8 @@
   "url": "https://raw.githubusercontent.com/s0ulcoil/HavenVPN/refs/heads/main/Haven",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 69,
-  "lastAt": "2026-11-25T17:24:39.723Z"
+  "lastCount": 11,
+  "lastAt": "2026-11-29T01:01:05.934Z"
  },
  {
   "id": "mixer",
@@ -14,8 +14,8 @@
   "url": "https://raw.githubusercontent.com/PizdukMod/PizdukVPN/refs/heads/main/Mixer",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 78,
-  "lastAt": "2026-11-25T16:31:01.380Z"
+  "lastCount": 158,
+  "lastAt": "2026-11-29T01:01:05.934Z"
  },
  {
   "id": "goose",
@@ -23,8 +23,8 @@
   "url": "https://raw.githubusercontent.com/gooseteam-hackers/freevpn-cracks/refs/heads/main/subscription_auto.txt",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 76,
-  "lastAt": "2026-11-25T16:31:01.380Z"
+  "lastCount": 86,
+  "lastAt": "2026-11-29T01:01:05.934Z"
  },
  {
   "id": "steklo",
@@ -32,7 +32,7 @@
   "url": "https://raw.githubusercontent.com/OceaniaVPN/StekloVPN/refs/heads/main/configs/okeania_auto.txt",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 11,
-  "lastAt": "2026-11-25T16:31:01.380Z"
+  "lastCount": 21,
+  "lastAt": "2026-11-29T01:01:05.934Z"
  }
 ]
