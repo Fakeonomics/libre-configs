@@ -70,5 +70,12 @@
   "enabled": 1,
   "lastCount": 16,
   "lastAt": "2026-11-29T20:31:57.777Z"
+ },
+ {
+  "id": "raw-githubusercontent-co",
+  "name": "raw.githubusercontent.com",
+  "url": "https://raw.githubusercontent.com/s0oulcoil/HavenVPN/refs/heads/main/Haven",
+  "tier": "anchor",
+  "enabled": 1
  }
 ]
