@@ -49,6 +49,8 @@
   "name": "raw.githubusercontent.com",
   "url": "https://raw.githubusercontent.com/h84509253-netizen/vpnparser/main/all_base64.txt",
   "tier": "anchor",
-  "enabled": 1
+  "enabled": 1,
+  "lastCount": 0,
+  "lastAt": "2026-11-29T18:02:21.688Z"
  }
 ]
