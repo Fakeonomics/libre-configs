@@ -41,8 +41,8 @@
   "url": "https://sub.vlessfo.ru/vlessforu/working_configs.txt",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 95,
-  "lastAt": "2026-11-29T18:31:15.718Z"
+  "lastCount": 98,
+  "lastAt": "2026-11-29T19:31:07.179Z"
  },
  {
   "id": "raw-githubusercontent-",
@@ -50,8 +50,8 @@
   "url": "https://raw.githubusercontent.com/h84509253-netizen/vpnparser/main/all_base64.txt",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 22,
-  "lastAt": "2026-11-29T18:21:09.847Z"
+  "lastCount": 29,
+  "lastAt": "2026-11-29T19:31:07.179Z"
  },
  {
   "id": "gidroksi-fun",
@@ -59,7 +59,7 @@
   "url": "https://gidroksi.fun/free",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 9,
-  "lastAt": "2026-11-29T18:21:09.847Z"
+  "lastCount": 7,
+  "lastAt": "2026-11-29T19:31:07.179Z"
  }
 ]
