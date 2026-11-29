@@ -67,6 +67,8 @@
   "name": "V2keys",
   "url": "https://v2keys.aeryxvpn.workers.dev",
   "tier": "anchor",
-  "enabled": 1
+  "enabled": 1,
+  "lastCount": 16,
+  "lastAt": "2026-11-29T20:31:57.777Z"
  }
 ]
