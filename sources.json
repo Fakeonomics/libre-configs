@@ -5,8 +5,8 @@
   "url": "https://raw.githubusercontent.com/s0ulcoil/HavenVPN/refs/heads/main/Haven",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 15,
-  "lastAt": "2026-11-29T20:31:03.880Z"
+  "lastCount": 16,
+  "lastAt": "2026-11-29T20:36:49.529Z"
  },
  {
   "id": "mixer",
@@ -76,6 +76,8 @@
   "name": "raw.githubusercontent.com",
   "url": "https://raw.githubusercontent.com/s0oulcoil/HavenVPN/refs/heads/main/Haven",
   "tier": "anchor",
-  "enabled": 1
+  "enabled": 1,
+  "lastCount": 29,
+  "lastAt": "2026-11-29T20:36:49.529Z"
  }
 ]
