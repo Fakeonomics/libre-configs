@@ -41,8 +41,8 @@
   "url": "https://raw.githubusercontent.com/h84509253-netizen/vpnparser/main/all_base64.txt",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 165,
-  "lastAt": "2026-11-30T07:01:28.138Z"
+  "lastCount": 76,
+  "lastAt": "2026-11-30T13:31:11.670Z"
  },
  {
   "id": "gidroksi-fun",
@@ -50,8 +50,8 @@
   "url": "https://gidroksi.fun/free",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 26,
-  "lastAt": "2026-11-30T12:31:08.435Z"
+  "lastCount": 27,
+  "lastAt": "2026-11-30T13:31:11.670Z"
  },
  {
   "id": "v2keys",
@@ -59,8 +59,8 @@
   "url": "https://v2keys.aeryxvpn.workers.dev",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 22,
-  "lastAt": "2026-11-30T12:31:08.435Z"
+  "lastCount": 21,
+  "lastAt": "2026-11-30T13:31:11.670Z"
  },
  {
   "id": "havenvpn",
