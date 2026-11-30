@@ -5,8 +5,8 @@
   "url": "https://raw.githubusercontent.com/PizdukMod/PizdukVPN/refs/heads/main/Mixer",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 12,
-  "lastAt": "2026-11-29T17:01:13.958Z"
+  "lastCount": 192,
+  "lastAt": "2026-11-30T05:31:07.504Z"
  },
  {
   "id": "goose",
@@ -32,8 +32,8 @@
   "url": "https://sub.vlessfo.ru/vlessforu/working_configs.txt",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 291,
-  "lastAt": "2026-11-30T04:01:14.946Z"
+  "lastCount": 283,
+  "lastAt": "2026-11-30T05:31:07.504Z"
  },
  {
   "id": "raw-githubusercontent-",
@@ -59,8 +59,8 @@
   "url": "https://v2keys.aeryxvpn.workers.dev",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 25,
-  "lastAt": "2026-11-30T04:31:03.336Z"
+  "lastCount": 23,
+  "lastAt": "2026-11-30T05:31:07.504Z"
  },
  {
   "id": "havenvpn",
