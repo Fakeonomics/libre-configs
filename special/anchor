@@ -1,8 +1,8 @@
 #profile-title: .Libere VPN | @IFakeNews
 #support-url: https://t.me/IFakeNews
 #profile-update-interval: 1
-#announce: последнее обновление : 01.12.26 17:01 МСК | перед подключением проверяйте пинг - 🕒 | не работает? обновите - ↻
-#updated: 2026-12-01T14:01:10Z
+#announce: последнее обновление : 01.12.26 17:31 МСК | перед подключением проверяйте пинг - 🕒 | не работает? обновите - ↻
+#updated: 2026-12-01T14:31:05Z
 #count: 386
 hysteria2://89a4df1a-9b59-42e9-8dea-f859b0161d29@94.183.170.54:443?sni=w2y31bt.codyone.ru&alpn=h3&insecure=0#🇮🇷 .Libere VPN · Node 01
 vless://bab61ae8-b04f-474a-9268-d6becc3ca487@2.26.128.99:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=conf.emaar.ru&fp=firefox&pbk=n6uqg76Ky-Vl-HUDF_iwZTaK3L_iQ_YoFP92U8PPYS0&sid=6d2a8e5f1b9c3704&type=tcp#🇬🇧 .Libere VPN · Node 02
@@ -173,8 +173,8 @@ vless://af03246c-31ae-40a8-bb30-0cd024adef95@xray1-direct-mci1-fs-ce.freesocks.w
 vless://f3b73ce3-60ea-4cef-9b78-0465d0fdfd14@xray2-direct-mci1-fs-ce.freesocks.work:443?security=reality&encryption=none&pbk=7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=dl.google.com#🇺🇸 .Libere VPN · Node 167
 vless://4394ed22-92f3-4d3a-aaa0-0aa7a574f4cf@xray2-direct-mci1-fs-ce.freesocks.work:443?security=reality&encryption=none&pbk=7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=dl.google.com#🇺🇸 .Libere VPN · Node 168
 vless://6e7074b7-1af9-441d-9e01-2364e3eb8460@23.237.193.203:8443?encryption=none&flow=xtls-rprx-vision&pbk=7YLtXcQkTEdKyGFmgi42nK73i0ttAP9tcQV12o5Ylyo&security=reality&sid=9db6b6d13d17987e&sni=usa-nf.reddotcorp.org&type=tcp&fp=firefox#🇺🇸 .Libere VPN · Node 169
-vless://89424034-d8de-4173-98b6-ef0a85b8c98f@3f36efx.us3.h1clayd.click:443?encryption=none&type=xhttp&security=reality&sni=3f36efx.us3.h1clayd.click&pbk=MZ4gU15YKDBw7SFEdhkuyBuG4I6J_EM6Mcbb0o-mbUA&sid=0b503d1293abba47&fp=firefox&spx=%2F&path=%2F7fb870625004&mode=auto#🇷🇴 .Libere VPN · Node 170
-vless://89424034-d8de-4173-98b6-ef0a85b8c98f@179e8ft.us3.h1clayd.click:443?encryption=none&pbk=RH8zY6GSVhUlK6Syor-YAuSEzXHsat_8qjjFU9Bj_Bo&security=reality&sid=124d6c010d03e1af&sni=179e8ft.us3.h1clayd.click&spx=%2F&type=tcp&fp=ios#🇷🇴 .Libere VPN · Node 171
+vless://89424034-d8de-4173-98b6-ef0a85b8c98f@3f36efx.us3.h1clayd.click:443?encryption=none&type=xhttp&security=reality&sni=3f36efx.us3.h1clayd.click&pbk=MZ4gU15YKDBw7SFEdhkuyBuG4I6J_EM6Mcbb0o-mbUA&sid=0b503d1293abba47&fp=firefox&spx=%2F&path=%2F7fb870625004&mode=auto#🇺🇸 .Libere VPN · Node 170
+vless://89424034-d8de-4173-98b6-ef0a85b8c98f@179e8ft.us3.h1clayd.click:443?encryption=none&pbk=RH8zY6GSVhUlK6Syor-YAuSEzXHsat_8qjjFU9Bj_Bo&security=reality&sid=124d6c010d03e1af&sni=179e8ft.us3.h1clayd.click&spx=%2F&type=tcp&fp=ios#🇺🇸 .Libere VPN · Node 171
 vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@85.117.240.253:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=e293c7t.us3.h1clayd.click&fp=firefox&pbk=cEapNjAtrnPz_dCSziCJVvXJf2Mq_FtY5UabpQFmI0w&sid=449f801b009f33f4&spx=%2F#🇩🇪 .Libere VPN · Node 172
 vless://d3f0d021-6a98-43c1-ba26-b75bd0d145f0@154.29.159.211:26763?security=reality&encryption=none&flow=xtls-rprx-vision&pbk=9tgCHwsQFN0j6FaMsAeJN8TSD2qQFnX6JdTaEdp8TRU&fp=chrome&type=tcp&sni=apple.com&sid=b72b5eed#🇺🇸 .Libere VPN · Node 173
 vless://89424034-d8de-4173-98b6-ef0a85b8c98f@13.141.36.94:443?encryption=none&type=grpc&security=reality&serviceName=7d66dffa43a4&sni=020684g.us3.h1clayd.click&fp=firefox&pbk=CgkhG28lA0ZMQcAXyPZKihXGGdQHCWnze0JBNnI193o&sid=49fc8f7b5d9f71ad#🇷🇴 .Libere VPN · Node 174
@@ -242,7 +242,7 @@ vless://0bd8c571-79e9-413a-8d82-e59ee8654834@88.216.130.34:443?encryption=none&t
 vless://fb721937-6284-000b-9cbd-c3ba2cb66b4a@79.182.123.12:2096?type=tcp&security=reality&flow=xtls-rprx-vision&sni=edge-es.mntw.lol&pbk=fRppyprdYOZxftmc2eXUjjoHJSxTgBQy2P-G3bjz1FI&sid=5740f6f1655aff2a&fp=chrome#🇮🇱 .Libere VPN · Node 236
 vless://55ba7b31-b0eb-4362-9c9b-fc53b0a53fab@89.125.13.161:8443?mode=auto&path=%2F810011f9c542&security=reality&encryption=none&pbk=8kxKr4wsOvuLmNXQFdtPqKwtIA-zX2nvrZ2ro_nMTVA&fp=firefox&spx=%2F&type=xhttp&sni=ee1.setlocation.top&sid=14605d12bfd95119#🇮🇪 .Libere VPN · Node 237
 vless://6e7074b7-1af9-441d-9e01-2364e3eb8460@185.155.55.50:8443?encryption=none&pbk=ApMfbcEyBOve6DxXoBNVu3bCCzQ7XCEYB4ummsDtTBE&security=reality&sid=661766b2bcef440a&sni=ee-nf.reddotcorp.org&spx=%2Fv%2F7zpcwottodxve&type=tcp&fp=ios#🇷🇴 .Libere VPN · Node 238
-vless://fb721937-6284-4892-9cbd-c3ba2cb66b4a@79.182.123.12:2096?type=tcp&security=reality&flow=xtls-rprx-vision&sni=edge-es.mntw.lol&pbk=fRppyprdYOZxftmc2eXUjjoHJSxTgBQy2P-G3bjz1FI&sid=5740f6f1655aff2a&fp=chrome#🇪🇪 .Libere VPN · Node 239
+vless://fb721937-6284-4892-9cbd-c3ba2cb66b4a@79.182.123.12:2096?type=tcp&security=reality&flow=xtls-rprx-vision&sni=edge-es.mntw.lol&pbk=fRppyprdYOZxftmc2eXUjjoHJSxTgBQy2P-G3bjz1FI&sid=5740f6f1655aff2a&fp=chrome#🇮🇱 .Libere VPN · Node 239
 vless://e460e7b2-a146-4468-87ed-52510b2caae6@147.45.141.132:8881?security=reality&sni=dl.google.com&fp=qq&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&sid=aa&type=grpc&serviceName=grpc-tunnel#🇷🇺 .Libere VPN · Node 240
 vless://55ba7b31-b0eb-4362-9c9b-fc53b0a53fab@31.77.138.211:8443?encryption=none&type=xhttp&security=reality&path=%2F4c6a7f5ff99a&host=31.77.138.211&sni=fi3.setlocation.top&fp=firefox&pbk=NCJNc0NqiDsOmTx8gJSzdNhWylbA6jSaQQYKW50HKzc&sid=e4df5704c91b57bd#🇬🇧 .Libere VPN · Node 241
 vless://e460e7b2-a146-4468-87ed-52510b2caae6@147.45.141.132:8881?type=grpc&security=reality&sni=dl.google.com&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&sid=aabb&fp=qq&serviceName=grpc-tunnel#🇷🇺 .Libere VPN · Node 242
