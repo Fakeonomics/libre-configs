@@ -6,7 +6,7 @@
   "tier": "both",
   "enabled": 1,
   "lastCount": 12,
-  "lastAt": "2026-12-01T08:01:15.670Z"
+  "lastAt": "2026-12-01T09:31:04.891Z"
  },
  {
   "id": "mixer",
@@ -15,7 +15,7 @@
   "tier": "anchor",
   "enabled": 1,
   "lastCount": 294,
-  "lastAt": "2026-12-01T01:30:58.847Z"
+  "lastAt": "2026-12-01T09:31:04.891Z"
  },
  {
   "id": "goose",
@@ -24,7 +24,7 @@
   "tier": "anchor",
   "enabled": 1,
   "lastCount": 110,
-  "lastAt": "2026-12-01T01:30:58.847Z"
+  "lastAt": "2026-12-01T09:31:04.891Z"
  },
  {
   "id": "steklo",
@@ -33,6 +33,6 @@
   "tier": "anchor",
   "enabled": 1,
   "lastCount": 32,
-  "lastAt": "2026-12-01T04:30:58.984Z"
+  "lastAt": "2026-12-01T09:31:04.891Z"
  }
 ]
