@@ -14,8 +14,8 @@
   "url": "https://raw.githubusercontent.com/PizdukMod/PizdukVPN/refs/heads/main/Mixer",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 206,
-  "lastAt": "2026-12-02T07:01:14.504Z"
+  "lastCount": 188,
+  "lastAt": "2026-12-02T14:01:17.445Z"
  },
  {
   "id": "goose",
@@ -23,8 +23,8 @@
   "url": "https://raw.githubusercontent.com/gooseteam-hackers/freevpn-cracks/refs/heads/main/subscription_auto.txt",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 87,
-  "lastAt": "2026-12-02T07:01:14.504Z"
+  "lastCount": 93,
+  "lastAt": "2026-12-02T14:01:17.445Z"
  },
  {
   "id": "steklo",
