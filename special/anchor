@@ -1,8 +1,8 @@
 #profile-title: .Libere VPN | @IFakeNews
 #support-url: https://t.me/IFakeNews
 #profile-update-interval: 1
-#announce: последнее обновление : 02.12.26 18:01 МСК | перед подключением проверяйте пинг - 🕒 | не работает? обновите - ↻
-#updated: 2026-12-02T15:01:14Z
+#announce: последнее обновление : 02.12.26 18:30 МСК | перед подключением проверяйте пинг - 🕒 | не работает? обновите - ↻
+#updated: 2026-12-02T15:30:57Z
 #count: 303
 vless://c36ff30a-6f32-46e0-bb2f-fc2f64b0e21f@21fe89t.de35.h1clayd.shop:443?type=tcp&headerType=none&security=reality&fp=firefox&sni=21fe89t.de35.h1clayd.shop&pbk=h2M18On2dp9syLnPQJ0-sMvN1RBQNdGh5I8hQEWR4Do&sid=e8ad90b7cad2ed75#🇺🇸 .Libere VPN · Node 01
 vless://c36ff30a-6f32-46e0-bb2f-fc2f64b0e21f@153.56.231.182:443?type=tcp&security=reality&fp=firefox&sni=21fe89t.de35.h1clayd.shop&pbk=h2M18On2dp9syLnPQJ0-sMvN1RBQNdGh5I8hQEWR4Do&sid=e8ad90b7cad2ed75#🇺🇸 .Libere VPN · Node 02
@@ -136,7 +136,7 @@ vless://09cf3270-bf1a-42fd-b70b-4b41a6ca25a3@nl1.jetservaki.fit:443?encryption=n
 vless://2d6b68d0-8376-4338-8225-db1c8226a6eb@45.86.158.168:443?fp=firefox&pbk=U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM&security=reality&sid=3c32e1d148f1b29c&sni=8d3887t.nl20.h1clayd.shop&type=raw#🇩🇪 .Libere VPN · Node 130
 vless://726eaafe-2095-4542-b1cc-ad51f1f28964@dogklinik.growmart.site:443?flow=xtls-rprx-vision&type=raw&security=reality&sni=dogklinik.growmart.site&pbk=ju1YyCfbO_sLy_LZK6G7DbHpR8hhmSc4SaOLLbjuGSE&sid=cd9c321977831739&fp=firefox#🇮🇷 .Libere VPN · Node 131
 vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@e6d5a0g.nl10.h1clayd.click:443?type=grpc&security=reality&sni=e6d5a0g.nl10.h1clayd.click&pbk=rC0P9Nemb56CF3CeqfpFGtKWsHBiv4d_60oYXlMRUTI&sid=3b000ab2b01eaa42&fp=firefox&serviceName=2b7274e5a1b6#🇺🇸 .Libere VPN · Node 132
-vless://d336e8e0-5668-42af-87e2-577c904053b0@13.143.137.83:41010?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=6wEcjCOgl-LIN9otQ_UJgRQYLFlnKTEjdYnnqjj5cRY&security=reality&sid=911debda80e7b51b&sni=wf10.sondore.com&type=tcp#🇷🇺 .Libere VPN · Node 133
+vless://d336e8e0-5668-42af-87e2-577c904053b0@13.143.137.83:41010?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=6wEcjCOgl-LIN9otQ_UJgRQYLFlnKTEjdYnnqjj5cRY&security=reality&sid=911debda80e7b51b&sni=wf10.sondore.com&type=tcp#🇺🇸 .Libere VPN · Node 133
 vless://d6f86ea2-e932-1b63-aa54-e5203d42c173@168.113.143.63:443?flow=xtls-rprx-vision&pbk=pI3tt1STrFmME-DWvLyRNkv1cOMvhjvZivgUUVb0uHw&security=reality&sid=165001f96060b6bd&sni=charts.larchstatic.com&spx=%2Fv%2F7zpcwottodxve&type=tcp&fp=firefox#🇺🇸 .Libere VPN · Node 134
 vless://c18f2db6-a2d0-4c14-8db8-96d851d48131@45.142.212.158:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=q9qapixm0GnsSMSJ5LfT6Wb-VCoEVE1oOAoDAD0Ej2I&security=reality&sni=pl001.yandexdisc.xyz&type=tcp#🇷🇺 .Libere VPN · Node 135
 vless://e57b874a-f3d4-40be-8aa8-5b8b0b493e05@222.167.248.96:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=dipper-and-mabel.mult-fandom.ru&pbk=Z-v1tBIQpFBfedRUOeHovEVL6Y22KmrBrDWY23cgtAI&sid=4bd5aa582ceabfdd&fp=firefox#🇭🇰 .Libere VPN · Node 136
