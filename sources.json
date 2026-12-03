@@ -50,8 +50,8 @@
   "url": "https://raw.githubusercontent.com/h84509253-netizen/vpnparser/main/all_base64.txt",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 49,
-  "lastAt": "2026-12-03T10:31:03.022Z"
+  "lastCount": 47,
+  "lastAt": "2026-12-03T13:31:02.207Z"
  },
  {
   "id": "gidroksi",
@@ -68,7 +68,7 @@
   "url": "https://v2keys.aeryxvpn.workers.dev",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 18,
-  "lastAt": "2026-12-03T12:31:05.199Z"
+  "lastCount": 20,
+  "lastAt": "2026-12-03T13:31:02.207Z"
  }
 ]
