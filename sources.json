@@ -41,8 +41,8 @@
   "url": "https://sub.vlessfo.ru/vlessforu/working_configs.txt",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 257,
-  "lastAt": "2026-12-03T09:31:02.990Z"
+  "lastCount": 258,
+  "lastAt": "2026-12-03T10:31:03.022Z"
  },
  {
   "id": "raw-githubusercontent-",
@@ -50,8 +50,8 @@
   "url": "https://raw.githubusercontent.com/h84509253-netizen/vpnparser/main/all_base64.txt",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 104,
-  "lastAt": "2026-12-03T06:55:45.493Z"
+  "lastCount": 49,
+  "lastAt": "2026-12-03T10:31:03.022Z"
  },
  {
   "id": "gidroksi",
@@ -68,7 +68,7 @@
   "url": "https://v2keys.aeryxvpn.workers.dev",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 21,
-  "lastAt": "2026-12-03T09:31:02.990Z"
+  "lastCount": 19,
+  "lastAt": "2026-12-03T10:31:03.022Z"
  }
 ]
