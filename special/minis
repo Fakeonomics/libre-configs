@@ -1,42 +1,42 @@
 #profile-title: .Libere VPN | @IFakeNews
 #support-url: https://t.me/IFakeNews
 #profile-update-interval: 1
-#announce: последнее обновление : 03.12.26 22:01 МСК | перед подключением проверяйте пинг - 🕒 | не работает? обновите - ↻
-#updated: 2026-12-03T19:01:21Z
+#announce: последнее обновление : 03.12.26 22:31 МСК | перед подключением проверяйте пинг - 🕒 | не работает? обновите - ↻
+#updated: 2026-12-03T19:31:07Z
 #count: 36
-vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@ab9f61x.de27.hopnode.icu:443?encryption=none&type=xhttp&security=reality&sni=ab9f61x.de27.hopnode.icu&pbk=dUaGw_Y9L3CegLxlRNaOZfzWM5hOCxCfDUthiBAjb2s&sid=e7679b0c4e887974&fp=firefox&spx=/&path=/cc16e528cd9d&mode=auto#🇺🇸 .Libere VPN · Node 09
-hysteria2://2e42c1ee-aaaa-11ec-bb74-f23c9164ca5d@5a0dd205-tpneo0-twnp5a-ahsb.hk3.hyhuawei.com:443?insecure=1&sni=5a0dd205-tpneo0-twnp5a-ahsb.hk3.hyhuawei.com#🇭🇰 .Libere VPN · Node 18
-hysteria2://af7ddbb2-3567-11ec-bd7c-f23c913c8d2b@da756a00-tlsio0-u1q5od-t6fv.hk3.hyhuawei.com:443?insecure=1&sni=da756a00-tlsio0-u1q5od-t6fv.hk3.hyhuawei.com#🇭🇰 .Libere VPN · Node 16
-vless://b004845f-5c2e-4d86-b23f-34499f0bac2d@api.mediatropa.cc:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=api.mediatropa.cc&fp=firefox&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&spx=%2F&type=tcp#🇧🇷 .Libere VPN · Node 03
-hysteria2://ae5338ae-9a70-58c9-3d47-7d54a5675715@54045aec-tpneo0-tv7dx2-py5w.hk3.hyhuawei.com:443?sni=54045aec-tpneo0-tv7dx2-py5w.hk3.hyhuawei.com#🇭🇰 .Libere VPN · Node 27
-hysteria2://40fb1315-191a-11ed-b0ca-f23c91cfbbc9@f675b7ac-tmeqo0-0-1imi4.hk3.hyhuawei.com:443?insecure=1&sni=f675b7ac-tmeqo0-0-1imi4.hk3.hyhuawei.com#🇭🇰 .Libere VPN · Node 33
-hysteria2://61c4be90-6235-11ec-a8bf-f23c91cfbbc9@14f9d64f-tlsio0-tr9h64-1f1f1.hk3.hyhuawei.com:443?sni=14f9d64f-tlsio0-tr9h64-1f1f1.hk3.hyhuawei.com#🇭🇰 .Libere VPN · Node 24
-vless://910cc7cb-4255-432b-80c3-873e610ac73c@45.141.76.216:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=plato.ninonakano.info&fp=edge&pbk=bi6nc3_PcMa3ZxOkUH87JrRz8E7yiBJpv6Qnr46HCDY&sid=4098a82e9c343413&spx=%2F&type=tcp#🇷🇺 .Libere VPN · Node 05
-hysteria2://3bd247a8-993e-11ec-a8bf-f23c91cfbbc9@feaef557-tpneo0-u4ai7k-z7a1.hk3.hyhuawei.com:443?sni=feaef557-tpneo0-u4ai7k-z7a1.hk3.hyhuawei.com#🇭🇰 .Libere VPN · Node 13
-vless://2f2d6c8d-4715-4e6f-8c46-8eb6933152b0@189.74.116.15:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=api.mediatropa.cc&fp=firefox&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&spx=%2F&type=tcp#🇧🇷 .Libere VPN · Node 04
-hysteria2://f93486ce-cc84-11ed-9e98-f23c913c8d2b@b9bccf5a-tmeqo0-0-1jcwu.hk3.hyhuawei.com:443?insecure=1&sni=b9bccf5a-tmeqo0-0-1jcwu.hk3.hyhuawei.com#🇭🇰 .Libere VPN · Node 28
 hysteria2://40e084d6-0316-11f0-90e2-f23c913c8d2b@11b15510-tpneo0-u0aht1-1rz5s.hk3.hyhuawei.com:443?insecure=1&sni=11b15510-tpneo0-u0aht1-1rz5s.hk3.hyhuawei.com#🇭🇰 .Libere VPN · Node 22
-vless://a6890bb5-7821-4687-96e2-6041ce2d239b@angel.wowwow851.ir:20873?type=raw#🇺🇸 .Libere VPN · Node 10
-hysteria2://9d80dd14-ac44-11ee-a116-f23c9164ca5d@92e6c9f0-tmm5c0-twjnjx-1q9g2.hk3.hyhuawei.com:443?insecure=1&sni=92e6c9f0-tmm5c0-twjnjx-1q9g2.hk3.hyhuawei.com#🇭🇰 .Libere VPN · Node 34
 vless://b004845f-5c2e-4d86-b23f-34499f0bac2d@api.mediasvyaz.cc:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=api.mediasvyaz.cc&fp=firefox&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&spx=%2F&type=tcp#🇺🇸 .Libere VPN · Node 02
-hysteria2://203d1d64-3313-11ed-bb74-f23c9164ca5d@42895e4c-tpneo0-trpvht-1ey07.hk3.hyhuawei.com:443?insecure=1&sni=42895e4c-tpneo0-trpvht-1ey07.hk3.hyhuawei.com#🇭🇰 .Libere VPN · Node 17
-hysteria2://5f091cbe-fb34-11ea-9777-f23c9164ca5d@2193972c-tmkao0-u1vxv2-v3c2.hk3.hyhuawei.com:443?insecure=1&sni=2193972c-tmkao0-u1vxv2-v3c2.hk3.hyhuawei.com#🇭🇰 .Libere VPN · Node 30
-hysteria2://4cd1091c-efa7-44ef-a24d-be4c0ec63f64@46.243.233.254:20443?sni=ru.mediavitrina.com&pinSHA256=bf7bebeecc1878789d73090588553cc51b17fb3b64bcefb1a39f26426ac43281#🇳🇱 .Libere VPN · Node 07
-hysteria2://336501b6-51d2-11ee-a993-f23c9164ca5d@d16ed1e3-tpneo0-uaf248-1c9em.hk3.hyhuawei.com:443?insecure=1&sni=d16ed1e3-tpneo0-uaf248-1c9em.hk3.hyhuawei.com#🇭🇰 .Libere VPN · Node 20
+hysteria2://af7ddbb2-3567-11ec-bd7c-f23c913c8d2b@da756a00-tlsio0-u1q5od-t6fv.hk3.hyhuawei.com:443?insecure=1&sni=da756a00-tlsio0-u1q5od-t6fv.hk3.hyhuawei.com#🇭🇰 .Libere VPN · Node 16
+vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@ab9f61x.de27.hopnode.icu:443?encryption=none&type=xhttp&security=reality&sni=ab9f61x.de27.hopnode.icu&pbk=dUaGw_Y9L3CegLxlRNaOZfzWM5hOCxCfDUthiBAjb2s&sid=e7679b0c4e887974&fp=firefox&spx=/&path=/cc16e528cd9d&mode=auto#🇺🇸 .Libere VPN · Node 09
 hysteria2://92bd8c68-6434-11ee-b644-f23c91cfbbc9@3de2432e-tmm5c0-tonrqx-1khwf.hk3.hyhuawei.com:443#🇭🇰 .Libere VPN · Node 26
-hysteria2://8f99107c-f091-11ee-9935-f23c9164ca5d@2e0c62b2-tpneo0-tvh2gy-1qzi1.hk3.hyhuawei.com:443?sni=2e0c62b2-tpneo0-tvh2gy-1qzi1.hk3.hyhuawei.com#🇭🇰 .Libere VPN · Node 14
-hysteria2://4cd1091c-efa7-44ef-a24d-be4c0ec63f64@yellow-4hmq5ehr3ievlnabv8l2.concept7.ru:20443?sni=ru.mediavitrina.com&security=tls&pinSHA256=bf7bebeecc1878789d73090588553cc51b17fb3b64bcefb1a39f26426ac43281#🇷🇺 .Libere VPN · Node 06
 hysteria2://31676725-b0fd-fed2-c857-2da8ce5a6e4f@0140873d-tpp9c0-tuu6ec-jjv2.hk3.hyhuawei.com:443?insecure=1&sni=0140873d-tpp9c0-tuu6ec-jjv2.hk3.hyhuawei.com#🇭🇰 .Libere VPN · Node 19
+vless://910cc7cb-4255-432b-80c3-873e610ac73c@45.141.76.216:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=plato.ninonakano.info&fp=edge&pbk=bi6nc3_PcMa3ZxOkUH87JrRz8E7yiBJpv6Qnr46HCDY&sid=4098a82e9c343413&spx=%2F&type=tcp#🇷🇺 .Libere VPN · Node 05
 hysteria2://20f87b02-0eaa-11eb-8684-f23c913c8d2b@7bc65a80-tpneo0-tphvvu-gacy.hk3.hyhuawei.com:443?sni=7bc65a80-tpneo0-tphvvu-gacy.hk3.hyhuawei.com#🇭🇰 .Libere VPN · Node 32
 hysteria2://f93486ce-cc84-11ed-9e98-f23c913c8d2b@a044c416-tmkao0-u4zg37-1jcwu.hk3.hyhuawei.com:443?insecure=1&sni=a044c416-tmkao0-u4zg37-1jcwu.hk3.hyhuawei.com#🇭🇰 .Libere VPN · Node 29
-hysteria2://d095ecc6-7b69-11eb-b77b-f23c913c8d2b@ebd94864-tmm5c0-tvk1qn-19les.hk3.hyhuawei.com:443?insecure=1&sni=ebd94864-tmm5c0-tvk1qn-19les.hk3.hyhuawei.com#🇽🇽 .Libere VPN · Node 36
-hysteria2://5c02ab88-7b9c-11ea-8fc9-f23c913c8d2b@4e3949c1-tpp9c0-tvvhcz-tl32.hk3.hyhuawei.com:443?insecure=1&sni=4e3949c1-tpp9c0-tvvhcz-tl32.hk3.hyhuawei.com#🇭🇰 .Libere VPN · Node 23
 vless://c8c991f5-78b3-4224-918c-3b973fc1b42a@aisplay.ais.co.th:80?host=d18hybc8il36ui.cloudfront.net&path=%2Fzaya&security=none&type=ws#🇺🇸 .Libere VPN · Node 12
-hysteria2://c1785de0-212f-11ef-92aa-f23c9164ca5d@d86b403e-tpneo0-tyn7s3-1q3dm.hk3.hyhuawei.com:443?insecure=1&sni=d86b403e-tpneo0-tyn7s3-1q3dm.hk3.hyhuawei.com#🇽🇽 .Libere VPN · Node 35
-vless://ad2f3f39-aaa6-4e65-bd45-ba81c7fcf8ce@angel.wowwow851.ir:20873?type=raw#🇺🇸 .Libere VPN · Node 11
-hysteria2://91df5a86-fcdd-11ef-94aa-f23c913c8d2b@2d9b04d5-tlsio0-tuklme-ueq.hk3.hyhuawei.com:443?sni=2d9b04d5-tlsio0-tuklme-ueq.hk3.hyhuawei.com#🇭🇰 .Libere VPN · Node 15
-vless://012c68c0-8f80-4f42-a6c3-1c30b775c2c1@132.243.65.100:48291?type=xhttp&security=reality&fp=firefox&pbk=G51OiV7RC2b0BuT9zTcI12ACO24twvT8S5J0AdAq9k0&sid=312ec8&sni=sub3.newvpnsubscribe.cfd&mode=packet-up#🇺🇸 .Libere VPN · Node 08
-hysteria2://861726bb-c61a-b0e0-99fa-5ddfdcf21902@117776f2-tmm5c0-ttxkqc-e06r.hk3.hyhuawei.com:443?insecure=1&sni=117776f2-tmm5c0-ttxkqc-e06r.hk3.hyhuawei.com#🇭🇰 .Libere VPN · Node 25
-hysteria2://3fed19ea-1671-11f0-bd2e-f23c9164ca5d@a63e96ac-tlsio0-twj07b-fm2v.hk3.hyhuawei.com:443?sni=a63e96ac-tlsio0-twj07b-fm2v.hk3.hyhuawei.com#🇭🇰 .Libere VPN · Node 21
 hysteria2://5a4c13ae-6673-11ee-a149-f23c9164ca5d@a51e1808-tpneo0-tpda83-1lkbs.hk3.hyhuawei.com:443?insecure=1&sni=a51e1808-tpneo0-tpda83-1lkbs.hk3.hyhuawei.com#🇭🇰 .Libere VPN · Node 31
+hysteria2://ae5338ae-9a70-58c9-3d47-7d54a5675715@54045aec-tpneo0-tv7dx2-py5w.hk3.hyhuawei.com:443?sni=54045aec-tpneo0-tv7dx2-py5w.hk3.hyhuawei.com#🇭🇰 .Libere VPN · Node 27
+hysteria2://3bd247a8-993e-11ec-a8bf-f23c91cfbbc9@feaef557-tpneo0-u4ai7k-z7a1.hk3.hyhuawei.com:443?sni=feaef557-tpneo0-u4ai7k-z7a1.hk3.hyhuawei.com#🇭🇰 .Libere VPN · Node 13
+hysteria2://4cd1091c-efa7-44ef-a24d-be4c0ec63f64@yellow-4hmq5ehr3ievlnabv8l2.concept7.ru:20443?sni=ru.mediavitrina.com&security=tls&pinSHA256=bf7bebeecc1878789d73090588553cc51b17fb3b64bcefb1a39f26426ac43281#🇷🇺 .Libere VPN · Node 06
+hysteria2://c1785de0-212f-11ef-92aa-f23c9164ca5d@d86b403e-tpneo0-tyn7s3-1q3dm.hk3.hyhuawei.com:443?insecure=1&sni=d86b403e-tpneo0-tyn7s3-1q3dm.hk3.hyhuawei.com#🇭🇰 .Libere VPN · Node 35
+hysteria2://5c02ab88-7b9c-11ea-8fc9-f23c913c8d2b@4e3949c1-tpp9c0-tvvhcz-tl32.hk3.hyhuawei.com:443?insecure=1&sni=4e3949c1-tpp9c0-tvvhcz-tl32.hk3.hyhuawei.com#🇭🇰 .Libere VPN · Node 23
+hysteria2://203d1d64-3313-11ed-bb74-f23c9164ca5d@42895e4c-tpneo0-trpvht-1ey07.hk3.hyhuawei.com:443?insecure=1&sni=42895e4c-tpneo0-trpvht-1ey07.hk3.hyhuawei.com#🇭🇰 .Libere VPN · Node 17
+vless://b004845f-5c2e-4d86-b23f-34499f0bac2d@api.mediatropa.cc:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=api.mediatropa.cc&fp=firefox&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&spx=%2F&type=tcp#🇧🇷 .Libere VPN · Node 03
+hysteria2://861726bb-c61a-b0e0-99fa-5ddfdcf21902@117776f2-tmm5c0-ttxkqc-e06r.hk3.hyhuawei.com:443?insecure=1&sni=117776f2-tmm5c0-ttxkqc-e06r.hk3.hyhuawei.com#🇭🇰 .Libere VPN · Node 25
+hysteria2://f93486ce-cc84-11ed-9e98-f23c913c8d2b@b9bccf5a-tmeqo0-0-1jcwu.hk3.hyhuawei.com:443?insecure=1&sni=b9bccf5a-tmeqo0-0-1jcwu.hk3.hyhuawei.com#🇭🇰 .Libere VPN · Node 28
+hysteria2://5f091cbe-fb34-11ea-9777-f23c9164ca5d@2193972c-tmkao0-u1vxv2-v3c2.hk3.hyhuawei.com:443?insecure=1&sni=2193972c-tmkao0-u1vxv2-v3c2.hk3.hyhuawei.com#🇭🇰 .Libere VPN · Node 30
+hysteria2://91df5a86-fcdd-11ef-94aa-f23c913c8d2b@2d9b04d5-tlsio0-tuklme-ueq.hk3.hyhuawei.com:443?sni=2d9b04d5-tlsio0-tuklme-ueq.hk3.hyhuawei.com#🇭🇰 .Libere VPN · Node 15
+hysteria2://61c4be90-6235-11ec-a8bf-f23c91cfbbc9@14f9d64f-tlsio0-tr9h64-1f1f1.hk3.hyhuawei.com:443?sni=14f9d64f-tlsio0-tr9h64-1f1f1.hk3.hyhuawei.com#🇭🇰 .Libere VPN · Node 24
+hysteria2://4cd1091c-efa7-44ef-a24d-be4c0ec63f64@46.243.233.254:20443?sni=ru.mediavitrina.com&pinSHA256=bf7bebeecc1878789d73090588553cc51b17fb3b64bcefb1a39f26426ac43281#🇳🇱 .Libere VPN · Node 07
+hysteria2://40fb1315-191a-11ed-b0ca-f23c91cfbbc9@f675b7ac-tmeqo0-0-1imi4.hk3.hyhuawei.com:443?insecure=1&sni=f675b7ac-tmeqo0-0-1imi4.hk3.hyhuawei.com#🇭🇰 .Libere VPN · Node 33
+vless://2f2d6c8d-4715-4e6f-8c46-8eb6933152b0@189.74.116.15:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=api.mediatropa.cc&fp=firefox&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&spx=%2F&type=tcp#🇧🇷 .Libere VPN · Node 04
 vless://623727ae-abe1-45e8-b839-e338289d8b9a@144.31.179.230:2053?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.samsung.com&fp=chrome&pbk=f3Ooz7Yxw4QqQNxddxYG0zOewK8zullgKVTBZxR1a0Y&sid=cc981b746a300649&type=tcp#🇺🇸 .Libere VPN · Node 01
+hysteria2://3fed19ea-1671-11f0-bd2e-f23c9164ca5d@a63e96ac-tlsio0-twj07b-fm2v.hk3.hyhuawei.com:443?sni=a63e96ac-tlsio0-twj07b-fm2v.hk3.hyhuawei.com#🇭🇰 .Libere VPN · Node 21
+hysteria2://d095ecc6-7b69-11eb-b77b-f23c913c8d2b@ebd94864-tmm5c0-tvk1qn-19les.hk3.hyhuawei.com:443?insecure=1&sni=ebd94864-tmm5c0-tvk1qn-19les.hk3.hyhuawei.com#🇭🇰 .Libere VPN · Node 36
+vless://012c68c0-8f80-4f42-a6c3-1c30b775c2c1@132.243.65.100:48291?type=xhttp&security=reality&fp=firefox&pbk=G51OiV7RC2b0BuT9zTcI12ACO24twvT8S5J0AdAq9k0&sid=312ec8&sni=sub3.newvpnsubscribe.cfd&mode=packet-up#🇺🇸 .Libere VPN · Node 08
+vless://a6890bb5-7821-4687-96e2-6041ce2d239b@angel.wowwow851.ir:20873?type=raw#🇺🇸 .Libere VPN · Node 10
+vless://ad2f3f39-aaa6-4e65-bd45-ba81c7fcf8ce@angel.wowwow851.ir:20873?type=raw#🇺🇸 .Libere VPN · Node 11
+hysteria2://2e42c1ee-aaaa-11ec-bb74-f23c9164ca5d@5a0dd205-tpneo0-twnp5a-ahsb.hk3.hyhuawei.com:443?insecure=1&sni=5a0dd205-tpneo0-twnp5a-ahsb.hk3.hyhuawei.com#🇭🇰 .Libere VPN · Node 18
+hysteria2://9d80dd14-ac44-11ee-a116-f23c9164ca5d@92e6c9f0-tmm5c0-twjnjx-1q9g2.hk3.hyhuawei.com:443?insecure=1&sni=92e6c9f0-tmm5c0-twjnjx-1q9g2.hk3.hyhuawei.com#🇭🇰 .Libere VPN · Node 34
+hysteria2://8f99107c-f091-11ee-9935-f23c9164ca5d@2e0c62b2-tpneo0-tvh2gy-1qzi1.hk3.hyhuawei.com:443?sni=2e0c62b2-tpneo0-tvh2gy-1qzi1.hk3.hyhuawei.com#🇭🇰 .Libere VPN · Node 14
+hysteria2://336501b6-51d2-11ee-a993-f23c9164ca5d@d16ed1e3-tpneo0-uaf248-1c9em.hk3.hyhuawei.com:443?insecure=1&sni=d16ed1e3-tpneo0-uaf248-1c9em.hk3.hyhuawei.com#🇭🇰 .Libere VPN · Node 20
