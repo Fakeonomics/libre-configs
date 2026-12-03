@@ -23,8 +23,8 @@
   "url": "https://raw.githubusercontent.com/gooseteam-hackers/freevpn-cracks/refs/heads/main/subscription_auto.txt",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 93,
-  "lastAt": "2026-12-03T06:31:04.014Z"
+  "lastCount": 74,
+  "lastAt": "2026-12-03T16:31:08.944Z"
  },
  {
   "id": "steklo",
@@ -41,8 +41,8 @@
   "url": "https://sub.vlessfo.ru/vlessforu/working_configs.txt",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 234,
-  "lastAt": "2026-12-03T15:01:24.329Z"
+  "lastCount": 230,
+  "lastAt": "2026-12-03T16:31:08.944Z"
  },
  {
   "id": "raw-githubusercontent-",
@@ -50,8 +50,8 @@
   "url": "https://raw.githubusercontent.com/h84509253-netizen/vpnparser/main/all_base64.txt",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 47,
-  "lastAt": "2026-12-03T13:31:02.207Z"
+  "lastCount": 38,
+  "lastAt": "2026-12-03T16:31:08.944Z"
  },
  {
   "id": "gidroksi",
@@ -59,8 +59,8 @@
   "url": "https://gidroksi.fun/free",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 41,
-  "lastAt": "2026-12-03T15:01:24.329Z"
+  "lastCount": 35,
+  "lastAt": "2026-12-03T16:31:08.944Z"
  },
  {
   "id": "v2keys",
@@ -68,7 +68,7 @@
   "url": "https://v2keys.aeryxvpn.workers.dev",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 12,
-  "lastAt": "2026-12-03T15:31:06.476Z"
+  "lastCount": 18,
+  "lastAt": "2026-12-03T16:31:08.944Z"
  }
 ]
