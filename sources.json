@@ -59,8 +59,8 @@
   "url": "https://gidroksi.fun/free",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 35,
-  "lastAt": "2026-12-03T16:31:08.944Z"
+  "lastCount": 37,
+  "lastAt": "2026-12-03T17:31:07.884Z"
  },
  {
   "id": "v2keys",
@@ -68,7 +68,7 @@
   "url": "https://v2keys.aeryxvpn.workers.dev",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 18,
-  "lastAt": "2026-12-03T16:31:08.944Z"
+  "lastCount": 14,
+  "lastAt": "2026-12-03T17:31:07.884Z"
  }
 ]
