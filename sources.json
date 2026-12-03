@@ -41,8 +41,8 @@
   "url": "https://sub.vlessfo.ru/vlessforu/working_configs.txt",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 277,
-  "lastAt": "2026-12-03T06:55:04.012Z"
+  "lastCount": 255,
+  "lastAt": "2026-12-03T08:31:10.039Z"
  },
  {
   "id": "raw-githubusercontent-",
@@ -68,7 +68,7 @@
   "url": "https://v2keys.aeryxvpn.workers.dev",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 24,
-  "lastAt": "2026-12-03T07:31:05.092Z"
+  "lastCount": 22,
+  "lastAt": "2026-12-03T08:31:10.039Z"
  }
 ]
