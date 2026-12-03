@@ -46,11 +46,27 @@
  },
  {
   "id": "raw-githubusercontent-",
-  "name": "raw.githubusercontent.com",
+  "name": "vpnparser",
   "url": "https://raw.githubusercontent.com/h84509253-netizen/vpnparser/main/all_base64.txt",
   "tier": "anchor",
   "enabled": 1,
   "lastCount": 104,
   "lastAt": "2026-12-03T06:55:45.493Z"
+ },
+ {
+  "id": "gidroksi",
+  "name": "gidroksi.fun",
+  "url": "https://gidroksi.fun/free",
+  "tier": "both",
+  "enabled": 1,
+  "lastCount": 0
+ },
+ {
+  "id": "v2keys",
+  "name": "V2keys",
+  "url": "https://v2keys.aeryxvpn.workers.dev",
+  "tier": "anchor",
+  "enabled": 1,
+  "lastCount": 0
  }
 ]
