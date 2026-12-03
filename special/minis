@@ -1,23 +1,26 @@
 #profile-title: .Libere VPN | @IFakeNews
 #support-url: https://t.me/IFakeNews
 #profile-update-interval: 1
-#announce: последнее обновление : 03.12.26 23:01 МСК | перед подключением проверяйте пинг - 🕒 | не работает? обновите - ↻
-#updated: 2026-12-03T20:01:16Z
-#count: 17
-vless://b004845f-5c2e-4d86-b23f-34499f0bac2d@api.mediatropa.cc:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=api.mediatropa.cc&fp=firefox&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&spx=%2F&type=tcp#🇧🇷 .Libere VPN · Node 03
-vless://c8c991f5-78b3-4224-918c-3b973fc1b42a@aisplay.ais.co.th:80?host=d18hybc8il36ui.cloudfront.net&path=%2Fzaya&security=none&type=ws#🇺🇸 .Libere VPN · Node 16
-vless://caae1933-40df-4835-914b-28548e98e320@cdn-mow2.xecox.com:2053?encryption=none&type=xhttp&security=reality&sni=cdn-ams1.xecox.com&pbk=s_-S_I1J2Y8qE6pq5_JjumaaajmO59f5AnMUj5EyunE&sid=6e73f574962fd13b&fp=firefox&path=/cdn-edge&mode=auto#🇷🇺 .Libere VPN · Node 09
-hysteria2://4cd1091c-efa7-44ef-a24d-be4c0ec63f64@yellow-4hmq5ehr3ievlnabv8l2.concept7.ru:20443?sni=ru.mediavitrina.com&security=tls&pinSHA256=bf7bebeecc1878789d73090588553cc51b17fb3b64bcefb1a39f26426ac43281#🇷🇺 .Libere VPN · Node 06
-vless://012c68c0-8f80-4f42-a6c3-1c30b775c2c1@132.243.65.100:48291?type=xhttp&security=reality&fp=firefox&pbk=G51OiV7RC2b0BuT9zTcI12ACO24twvT8S5J0AdAq9k0&sid=312ec8&sni=sub3.newvpnsubscribe.cfd&mode=packet-up#🇺🇸 .Libere VPN · Node 08
-vless://a6890bb5-7821-4687-96e2-6041ce2d239b@angel.wowwow851.ir:20873?type=raw#🇺🇸 .Libere VPN · Node 12
-hysteria2://4cd1091c-efa7-44ef-a24d-be4c0ec63f64@46.243.233.254:20443?sni=ru.mediavitrina.com&pinSHA256=bf7bebeecc1878789d73090588553cc51b17fb3b64bcefb1a39f26426ac43281#🇳🇱 .Libere VPN · Node 07
-vless://b004845f-5c2e-4d86-b23f-34499f0bac2d@api.mediasvyaz.cc:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=api.mediasvyaz.cc&fp=firefox&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&spx=%2F&type=tcp#🇺🇸 .Libere VPN · Node 02
-vless://910cc7cb-4255-432b-80c3-873e610ac73c@45.141.76.216:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=plato.ninonakano.info&fp=edge&pbk=bi6nc3_PcMa3ZxOkUH87JrRz8E7yiBJpv6Qnr46HCDY&sid=4098a82e9c343413&spx=%2F&type=tcp#🇷🇺 .Libere VPN · Node 05
-hysteria2://alvin9999.com@42.200.173.148:34567?sni=quick.634570.xyz#🇭🇰 .Libere VPN · Node 17
-vless://caae1933-40df-4835-914b-28548e98e320@cdn-mow3.xecox.com:2053?encryption=none&type=xhttp&security=reality&sni=cdn-ams1.xecox.com&pbk=s_-S_I1J2Y8qE6pq5_JjumaaajmO59f5AnMUj5EyunE&sid=6e73f574962fd13b&fp=firefox&path=/cdn-edge&mode=auto#🇷🇺 .Libere VPN · Node 10
-vless://d2ad33b9-49fe-4149-a60e-544a1e6db28e@plnext-02.avroraservice.online:8443?encryption=none&type=xhttp&security=reality&sni=cdn-plng.cahmes.space&pbk=CfNBTIsftRSg56DcYqqFTug11Ff4IirfnbUAzyL6ZmE&sid=39a5886e503ec5ab&fp=firefox&path=/xhttp&mode=stream-one&extra=%7B%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A0%2C%22maxConcurrency%22%3A%2216-32%22%2C%22maxConnections%22%3A0%2C%22hKeepAlivePeriod%22%3A0%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%7D%7D#🇺🇸 .Libere VPN · Node 11
+#announce: последнее обновление : 04.12.26 00:31 МСК | перед подключением проверяйте пинг - 🕒 | не работает? обновите - ↻
+#updated: 2026-12-03T21:31:02Z
+#count: 20
+vless://012c68c0-8f80-4f42-a6c3-1c30b775c2c1@c86c75t.de8.hopnode.icu:443?encryption=none&type=tcp&security=reality&sni=c86c75t.de8.hopnode.icu&pbk=V5QMSIW411RqZ4aR_6iQHpsgVgMEc1t_x2e6VT5-px4&sid=b4328e44caa52be1&fp=firefox&spx=/#🇩🇪 .Libere VPN · Node 13
 vless://2f2d6c8d-4715-4e6f-8c46-8eb6933152b0@189.74.116.15:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=api.mediatropa.cc&fp=firefox&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&spx=%2F&type=tcp#🇧🇷 .Libere VPN · Node 04
-vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@95e489t.pl17.hopnode.icu:443?type=raw&security=reality&sni=95e489t.pl17.hopnode.icu&pbk=tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4&sid=1463e3da6fb051f8&fp=firefox&spx=%2F#🇧🇷 .Libere VPN · Node 14
-vless://ad2f3f39-aaa6-4e65-bd45-ba81c7fcf8ce@angel.wowwow851.ir:20873?type=raw#🇺🇸 .Libere VPN · Node 13
-vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@85d9e9g.pl17.hopnode.icu:443?type=grpc&security=reality&sni=85d9e9g.pl17.hopnode.icu&pbk=ZT7jFrVK18lKfTYBoht7frfoK66Uqbt1Venu9wgLn1w&sid=5cbfeb6eeec6c9d0&fp=firefox&spx=%2F&serviceName=df97e0be0d84#🇧🇷 .Libere VPN · Node 15
+vless://ad2f3f39-aaa6-4e65-bd45-ba81c7fcf8ce@angel.wowwow851.ir:20873?type=raw#🇺🇸 .Libere VPN · Node 17
+vless://b004845f-5c2e-4d86-b23f-34499f0bac2d@api.mediatropa.cc:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=api.mediatropa.cc&fp=firefox&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&spx=%2F&type=tcp#🇧🇷 .Libere VPN · Node 03
+vless://a6890bb5-7821-4687-96e2-6041ce2d239b@angel.wowwow851.ir:20873?type=raw#🇺🇸 .Libere VPN · Node 16
+vless://c8c991f5-78b3-4224-918c-3b973fc1b42a@aisplay.ais.co.th:80?host=d18hybc8il36ui.cloudfront.net&path=%2Fzaya&security=none&type=ws#🇺🇸 .Libere VPN · Node 19
+hysteria2://4cd1091c-efa7-44ef-a24d-be4c0ec63f64@46.243.233.254:20443?sni=ru.mediavitrina.com&pinSHA256=bf7bebeecc1878789d73090588553cc51b17fb3b64bcefb1a39f26426ac43281#🇳🇱 .Libere VPN · Node 08
+vless://910cc7cb-4255-432b-80c3-873e610ac73c@45.141.76.216:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=plato.ninonakano.info&fp=edge&pbk=bi6nc3_PcMa3ZxOkUH87JrRz8E7yiBJpv6Qnr46HCDY&sid=4098a82e9c343413&spx=%2F&type=tcp#🇷🇺 .Libere VPN · Node 05
+vless://012c68c0-8f80-4f42-a6c3-1c30b775c2c1@132.243.65.100:48291?type=xhttp&security=reality&fp=firefox&pbk=G51OiV7RC2b0BuT9zTcI12ACO24twvT8S5J0AdAq9k0&sid=312ec8&sni=sub3.newvpnsubscribe.cfd&mode=packet-up#🇺🇸 .Libere VPN · Node 11
 vless://623727ae-abe1-45e8-b839-e338289d8b9a@144.31.179.230:2053?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.samsung.com&fp=chrome&pbk=f3Ooz7Yxw4QqQNxddxYG0zOewK8zullgKVTBZxR1a0Y&sid=cc981b746a300649&type=tcp#🇺🇸 .Libere VPN · Node 01
+vless://b004845f-5c2e-4d86-b23f-34499f0bac2d@api.mediasvyaz.cc:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=api.mediasvyaz.cc&fp=firefox&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&spx=%2F&type=tcp#🇺🇸 .Libere VPN · Node 02
+vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@95e489t.pl17.hopnode.icu:443?type=raw&security=reality&sni=95e489t.pl17.hopnode.icu&pbk=tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4&sid=1463e3da6fb051f8&fp=firefox&spx=%2F#🇧🇷 .Libere VPN · Node 14
+vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@85d9e9g.pl17.hopnode.icu:443?type=grpc&security=reality&sni=85d9e9g.pl17.hopnode.icu&pbk=ZT7jFrVK18lKfTYBoht7frfoK66Uqbt1Venu9wgLn1w&sid=5cbfeb6eeec6c9d0&fp=firefox&spx=%2F&serviceName=df97e0be0d84#🇧🇷 .Libere VPN · Node 18
+vless://12f2c5df-affe-48f1-bd49-614288282dd1@nl.srv.hiddenmedia.pw:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=nl.srv.hiddenmedia.pw&pbk=T-qDypPpfavzWteKpx1KjpW1USCjkBvNc6mzpRglw00&sid=e496f788cd4b7402&fp=firefox#🇷🇺 .Libere VPN · Node 07
+hy2://alvin9999.com@quick.634570.xyz:34567?insecure=1&sni=quick.634570.xyz#🇭🇰 .Libere VPN · Node 20
+hysteria2://4cd1091c-efa7-44ef-a24d-be4c0ec63f64@yellow-4hmq5ehr3ievlnabv8l2.concept7.ru:20443?sni=ru.mediavitrina.com&security=tls&pinSHA256=bf7bebeecc1878789d73090588553cc51b17fb3b64bcefb1a39f26426ac43281#🇷🇺 .Libere VPN · Node 09
+vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@878a3bx.pl17.hopnode.icu:443?encryption=none&type=xhttp&security=reality&sni=878a3bx.pl17.hopnode.icu&pbk=_NYsDQ9L1VzkIq24rFHS6jhqZS-0MoWnH1niOwlon1U&sid=5f848932f8ec5dcd&fp=firefox&spx=%2F&path=%2F405a9161442e&mode=auto#🇧🇷 .Libere VPN · Node 15
+vless://1472de90-39c6-44d8-8e40-eb770b2157ff@93.115.24.179:8443?mode=auto&path=%2Fastral-edge-h1&security=reality&pbk=OlPWlKmD5GYqS1ZlHYAxvJrNUwMdkkjiVDKYy7fWiTk&host=www.apple.com&fp=firefox&type=xhttp&sni=www.apple.com&sid=a321feb4cb08b202#🇱🇹 .Libere VPN · Node 06
+vless://fdd8f4d0-4500-11ef-8227-1577c1651679@104.17.3.81:80?type=ws&host=sg-vless-ws.bypass.id#🇺🇸 .Libere VPN · Node 10
+vless://ca416814-a49f-4994-8558-b0475df6b217@87.247.142.242:443?encryption=none&type=xhttp&security=reality&sni=www.nespresso.com&pbk=uf8EHyBFoLFDGoAeOoha_wGtOmL_6yuYHU29Jo5x0ng&sid=5259c5cb&path=%2Fe8c6772f-43a0-4ce2-b0bc-e3cebe5cacd8&host=www.nespresso.com&mode=auto&fp=edge#🇷🇺 .Libere VPN · Node 12
