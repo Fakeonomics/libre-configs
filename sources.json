@@ -5,8 +5,8 @@
   "url": "https://raw.githubusercontent.com/s0ulcoil/HavenVPN/refs/heads/main/Haven",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 13,
-  "lastAt": "2026-12-04T19:31:06.586Z"
+  "lastCount": 11,
+  "lastAt": "2026-12-04T20:01:20.204Z"
  },
  {
   "id": "mixer",
@@ -41,8 +41,8 @@
   "url": "https://sub.vlessfo.ru/vlessforu/working_configs.txt",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 356,
-  "lastAt": "2026-12-04T18:31:08.361Z"
+  "lastCount": 370,
+  "lastAt": "2026-12-04T20:01:20.204Z"
  },
  {
   "id": "raw-githubusercontent-",
