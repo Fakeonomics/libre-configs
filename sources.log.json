@@ -1,5 +1,23 @@
 [
  {
+  "at": "2026-12-05T13:30:59.227Z",
+  "msg": "update",
+  "n": 11,
+  "names": [
+   "HavenVPN",
+   "Mixer",
+   "Goose",
+   "Steklo",
+   "sub.vlessfo.ru",
+   "vpnparser",
+   "gidroksi.fun",
+   "V2keys",
+   "freetg-sub-main.layero.app",
+   "hub.mos.ru",
+   "github.com"
+  ]
+ },
+ {
   "at": "2026-12-05T12:58:25.117Z",
   "msg": "update",
   "n": 10,
