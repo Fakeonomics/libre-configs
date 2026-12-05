@@ -85,6 +85,8 @@
   "name": "hub.mos.ru",
   "url": "https://hub.mos.ru/kfwl/auto/-/raw/main/wl",
   "tier": "anchor",
-  "enabled": 1
+  "enabled": 1,
+  "lastCount": 11,
+  "lastAt": "2026-12-05T12:58:38.341Z"
  }
 ]
