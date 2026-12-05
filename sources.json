@@ -41,8 +41,8 @@
   "url": "https://sub.vlessfo.ru/vlessforu/working_configs.txt",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 0,
-  "lastAt": "2026-12-05T12:31:07.484Z"
+  "lastCount": 277,
+  "lastAt": "2026-12-05T12:53:51.243Z"
  },
  {
   "id": "raw-githubusercontent-",
@@ -76,6 +76,8 @@
   "name": "raw.githubusercontent.com",
   "url": "https://raw.githubusercontent.com/andrewvpnfree/dsnowa/refs/heads/main/extracted_keys.txt",
   "tier": "both",
-  "enabled": 1
+  "enabled": 1,
+  "lastCount": 32,
+  "lastAt": "2026-12-05T12:53:51.243Z"
  }
 ]
