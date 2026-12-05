@@ -77,8 +77,8 @@
   "url": "https://freetg-sub-main.layero.app/subs/wl.txt",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 15,
-  "lastAt": "2026-12-05T18:01:23.168Z"
+  "lastCount": 13,
+  "lastAt": "2026-12-05T19:01:19.923Z"
  },
  {
   "id": "hub-mos-ru",
@@ -86,8 +86,8 @@
   "url": "https://hub.mos.ru/kfwl/auto/-/raw/main/wl",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 4,
-  "lastAt": "2026-12-05T18:31:14.064Z"
+  "lastCount": 3,
+  "lastAt": "2026-12-05T19:01:19.923Z"
  },
  {
   "id": "github-com",
