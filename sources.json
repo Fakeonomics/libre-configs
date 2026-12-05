@@ -50,8 +50,8 @@
   "url": "https://raw.githubusercontent.com/h84509253-netizen/vpnparser/main/all_base64.txt",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 31,
-  "lastAt": "2026-12-05T16:31:12.425Z"
+  "lastCount": 28,
+  "lastAt": "2026-12-05T20:01:28.647Z"
  },
  {
   "id": "gidroksi",
@@ -59,8 +59,8 @@
   "url": "https://gidroksi.fun/free",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 19,
-  "lastAt": "2026-12-05T17:31:09.398Z"
+  "lastCount": 131,
+  "lastAt": "2026-12-05T20:01:28.647Z"
  },
  {
   "id": "v2keys",
@@ -77,8 +77,8 @@
   "url": "https://freetg-sub-main.layero.app/subs/wl.txt",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 13,
-  "lastAt": "2026-12-05T19:01:19.923Z"
+  "lastCount": 12,
+  "lastAt": "2026-12-05T20:01:28.647Z"
  },
  {
   "id": "hub-mos-ru",
@@ -86,8 +86,8 @@
   "url": "https://hub.mos.ru/kfwl/auto/-/raw/main/wl",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 3,
-  "lastAt": "2026-12-05T19:01:19.923Z"
+  "lastCount": 6,
+  "lastAt": "2026-12-05T20:01:28.647Z"
  },
  {
   "id": "github-com",
