@@ -70,14 +70,5 @@
   "enabled": 1,
   "lastCount": 20,
   "lastAt": "2026-12-05T12:31:07.484Z"
- },
- {
-  "id": "raw-githubusercontent--2",
-  "name": "raw.githubusercontent.com",
-  "url": "https://raw.githubusercontent.com/andrewvpnfree/dsnowa/refs/heads/main/extracted_keys.txt",
-  "tier": "both",
-  "enabled": 1,
-  "lastCount": 32,
-  "lastAt": "2026-12-05T12:53:51.243Z"
  }
 ]
