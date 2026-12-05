@@ -14,8 +14,8 @@
   "url": "https://raw.githubusercontent.com/PizdukMod/PizdukVPN/refs/heads/main/Mixer",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 252,
-  "lastAt": "2026-12-05T05:30:59.104Z"
+  "lastCount": 156,
+  "lastAt": "2026-12-05T17:01:22.220Z"
  },
  {
   "id": "goose",
@@ -77,8 +77,8 @@
   "url": "https://freetg-sub-main.layero.app/subs/wl.txt",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 16,
-  "lastAt": "2026-12-05T12:56:04.036Z"
+  "lastCount": 14,
+  "lastAt": "2026-12-05T17:01:22.220Z"
  },
  {
   "id": "hub-mos-ru",
@@ -86,8 +86,8 @@
   "url": "https://hub.mos.ru/kfwl/auto/-/raw/main/wl",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 6,
-  "lastAt": "2026-12-05T16:31:12.425Z"
+  "lastCount": 7,
+  "lastAt": "2026-12-05T17:01:22.220Z"
  },
  {
   "id": "github-com",
