@@ -41,8 +41,8 @@
   "url": "https://sub.vlessfo.ru/vlessforu/working_configs.txt",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 313,
-  "lastAt": "2026-12-05T11:31:01.148Z"
+  "lastCount": 0,
+  "lastAt": "2026-12-05T12:31:07.484Z"
  },
  {
   "id": "raw-githubusercontent-",
@@ -59,8 +59,8 @@
   "url": "https://gidroksi.fun/free",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 54,
-  "lastAt": "2026-12-05T10:31:00.403Z"
+  "lastCount": 45,
+  "lastAt": "2026-12-05T12:31:07.484Z"
  },
  {
   "id": "v2keys",
@@ -68,7 +68,7 @@
   "url": "https://v2keys.aeryxvpn.workers.dev",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 22,
-  "lastAt": "2026-12-05T11:31:01.148Z"
+  "lastCount": 20,
+  "lastAt": "2026-12-05T12:31:07.484Z"
  }
 ]
