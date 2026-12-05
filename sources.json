@@ -76,6 +76,8 @@
   "name": "freetg-sub-main.layero.app",
   "url": "https://freetg-sub-main.layero.app/subs/wl.txt",
   "tier": "both",
-  "enabled": 1
+  "enabled": 1,
+  "lastCount": 16,
+  "lastAt": "2026-12-05T12:56:04.036Z"
  }
 ]
