@@ -88,5 +88,12 @@
   "enabled": 1,
   "lastCount": 11,
   "lastAt": "2026-12-05T12:58:38.341Z"
+ },
+ {
+  "id": "github-com",
+  "name": "github.com",
+  "url": "https://github.com/Remiuc0ff/vpn-hiddifycode/raw/refs/heads/main/sigridforum",
+  "tier": "anchor",
+  "enabled": 1
  }
 ]
