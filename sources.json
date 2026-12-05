@@ -79,5 +79,12 @@
   "enabled": 1,
   "lastCount": 16,
   "lastAt": "2026-12-05T12:56:04.036Z"
+ },
+ {
+  "id": "hub-mos-ru",
+  "name": "hub.mos.ru",
+  "url": "https://hub.mos.ru/kfwl/auto/-/raw/main/wl",
+  "tier": "anchor",
+  "enabled": 1
  }
 ]
