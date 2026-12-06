@@ -23,8 +23,8 @@
   "url": "https://raw.githubusercontent.com/gooseteam-hackers/freevpn-cracks/refs/heads/main/subscription_auto.txt",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 188,
-  "lastAt": "2026-12-06T01:31:01.740Z"
+  "lastCount": 160,
+  "lastAt": "2026-12-06T10:01:18.179Z"
  },
  {
   "id": "steklo",
@@ -77,8 +77,8 @@
   "url": "https://freetg-sub-main.layero.app/subs/wl.txt",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 10,
-  "lastAt": "2026-12-06T09:01:18.082Z"
+  "lastCount": 7,
+  "lastAt": "2026-12-06T10:01:18.179Z"
  },
  {
   "id": "hub-mos-ru",
@@ -95,7 +95,7 @@
   "url": "https://github.com/Remiuc0ff/vpn-hiddifycode/raw/refs/heads/main/sigridforum",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 92,
-  "lastAt": "2026-12-06T09:31:02.187Z"
+  "lastCount": 90,
+  "lastAt": "2026-12-06T10:01:18.179Z"
  }
 ]
