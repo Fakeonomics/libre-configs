@@ -68,8 +68,8 @@
   "url": "https://v2keys.aeryxvpn.workers.dev",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 116,
-  "lastAt": "2026-12-08T10:31:13.375Z"
+  "lastCount": 112,
+  "lastAt": "2026-12-08T12:31:14.528Z"
  },
  {
   "id": "freetg-sub-main-layero",
@@ -86,8 +86,8 @@
   "url": "https://hub.mos.ru/kfwl/auto/-/raw/main/wl",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 7,
-  "lastAt": "2026-12-08T12:01:28.145Z"
+  "lastCount": 10,
+  "lastAt": "2026-12-08T12:31:14.528Z"
  },
  {
   "id": "github-com",
@@ -95,7 +95,7 @@
   "url": "https://github.com/Remiuc0ff/vpn-hiddifycode/raw/refs/heads/main/sigridforum",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 86,
-  "lastAt": "2026-12-08T12:01:28.145Z"
+  "lastCount": 69,
+  "lastAt": "2026-12-08T12:31:14.528Z"
  }
 ]
