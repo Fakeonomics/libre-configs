@@ -23,8 +23,8 @@
   "url": "https://raw.githubusercontent.com/gooseteam-hackers/freevpn-cracks/refs/heads/main/subscription_auto.txt",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 142,
-  "lastAt": "2026-12-08T03:36:37.812Z"
+  "lastCount": 134,
+  "lastAt": "2026-12-08T10:01:26.513Z"
  },
  {
   "id": "steklo",
@@ -41,8 +41,8 @@
   "url": "https://sub.vlessfo.ru/vlessforu/working_configs.txt",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 324,
-  "lastAt": "2026-12-08T09:01:22.687Z"
+  "lastCount": 0,
+  "lastAt": "2026-12-08T10:01:26.513Z"
  },
  {
   "id": "raw-githubusercontent-",
@@ -59,8 +59,8 @@
   "url": "https://gidroksi.fun/free",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 66,
-  "lastAt": "2026-12-08T09:31:08.302Z"
+  "lastCount": 72,
+  "lastAt": "2026-12-08T10:01:26.513Z"
  },
  {
   "id": "v2keys",
@@ -86,8 +86,8 @@
   "url": "https://hub.mos.ru/kfwl/auto/-/raw/main/wl",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 13,
-  "lastAt": "2026-12-08T08:45:51.196Z"
+  "lastCount": 6,
+  "lastAt": "2026-12-08T10:01:26.513Z"
  },
  {
   "id": "github-com",
@@ -95,7 +95,7 @@
   "url": "https://github.com/Remiuc0ff/vpn-hiddifycode/raw/refs/heads/main/sigridforum",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 142,
-  "lastAt": "2026-12-08T09:31:08.302Z"
+  "lastCount": 134,
+  "lastAt": "2026-12-08T10:01:26.513Z"
  }
 ]
