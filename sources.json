@@ -86,8 +86,8 @@
   "url": "https://hub.mos.ru/kfwl/auto/-/raw/main/wl",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 10,
-  "lastAt": "2026-12-09T13:01:22.930Z"
+  "lastCount": 13,
+  "lastAt": "2026-12-09T14:01:21.339Z"
  },
  {
   "id": "github-com",
@@ -95,7 +95,7 @@
   "url": "https://github.com/Remiuc0ff/vpn-hiddifycode/raw/refs/heads/main/sigridforum",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 141,
-  "lastAt": "2026-12-09T13:31:16.112Z"
+  "lastCount": 147,
+  "lastAt": "2026-12-09T14:01:21.339Z"
  }
 ]
