@@ -59,8 +59,8 @@
   "url": "https://gidroksi.fun/free",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 50,
-  "lastAt": "2026-12-09T16:31:12.003Z"
+  "lastCount": 43,
+  "lastAt": "2026-12-09T17:31:10.810Z"
  },
  {
   "id": "v2keys",
@@ -68,8 +68,8 @@
   "url": "https://v2keys.aeryxvpn.workers.dev",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 292,
-  "lastAt": "2026-12-09T16:31:12.003Z"
+  "lastCount": 246,
+  "lastAt": "2026-12-09T17:31:10.810Z"
  },
  {
   "id": "freetg-sub-main-layero",
@@ -95,7 +95,7 @@
   "url": "https://github.com/Remiuc0ff/vpn-hiddifycode/raw/refs/heads/main/sigridforum",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 115,
-  "lastAt": "2026-12-09T17:01:27.997Z"
+  "lastCount": 106,
+  "lastAt": "2026-12-09T17:31:10.810Z"
  }
 ]
