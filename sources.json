@@ -68,8 +68,8 @@
   "url": "https://v2keys.aeryxvpn.workers.dev",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 224,
-  "lastAt": "2026-12-10T08:31:10.468Z"
+  "lastCount": 228,
+  "lastAt": "2026-12-10T09:12:14.196Z"
  },
  {
   "id": "freetg-sub-main-layero",
@@ -95,7 +95,7 @@
   "url": "https://github.com/Remiuc0ff/vpn-hiddifycode/raw/refs/heads/main/sigridforum",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 81,
-  "lastAt": "2026-12-10T09:05:34.881Z"
+  "lastCount": 85,
+  "lastAt": "2026-12-10T09:12:14.196Z"
  }
 ]
