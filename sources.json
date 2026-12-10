@@ -14,8 +14,8 @@
   "url": "https://raw.githubusercontent.com/PizdukMod/PizdukVPN/refs/heads/main/Mixer",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 277,
-  "lastAt": "2026-12-09T23:31:10.357Z"
+  "lastCount": 152,
+  "lastAt": "2026-12-10T12:31:06.084Z"
  },
  {
   "id": "goose",
@@ -68,8 +68,8 @@
   "url": "https://v2keys.aeryxvpn.workers.dev",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 266,
-  "lastAt": "2026-12-10T11:31:17.841Z"
+  "lastCount": 234,
+  "lastAt": "2026-12-10T12:31:06.084Z"
  },
  {
   "id": "freetg-sub-main-layero",
@@ -95,7 +95,7 @@
   "url": "https://github.com/Remiuc0ff/vpn-hiddifycode/raw/refs/heads/main/sigridforum",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 67,
-  "lastAt": "2026-12-10T12:01:27.515Z"
+  "lastCount": 75,
+  "lastAt": "2026-12-10T12:31:06.084Z"
  }
 ]
