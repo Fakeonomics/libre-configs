@@ -5,8 +5,8 @@
   "url": "https://raw.githubusercontent.com/s0ulcoil/HavenVPN/refs/heads/main/Haven",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 36,
-  "lastAt": "2026-12-11T20:31:10.943Z"
+  "lastCount": 32,
+  "lastAt": "2026-12-11T22:31:03.322Z"
  },
  {
   "id": "mixer",
@@ -59,8 +59,8 @@
   "url": "https://gidroksi.fun/free",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 11,
-  "lastAt": "2026-12-11T21:01:18.271Z"
+  "lastCount": 18,
+  "lastAt": "2026-12-11T22:31:03.322Z"
  },
  {
   "id": "v2keys",
@@ -68,8 +68,8 @@
   "url": "https://v2keys.aeryxvpn.workers.dev",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 108,
-  "lastAt": "2026-12-11T21:31:10.395Z"
+  "lastCount": 114,
+  "lastAt": "2026-12-11T22:31:03.322Z"
  },
  {
   "id": "freetg-sub-main-layero",
@@ -95,7 +95,7 @@
   "url": "https://github.com/Remiuc0ff/vpn-hiddifycode/raw/refs/heads/main/sigridforum",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 25,
-  "lastAt": "2026-12-11T20:31:10.943Z"
+  "lastCount": 26,
+  "lastAt": "2026-12-11T22:31:03.322Z"
  }
 ]
