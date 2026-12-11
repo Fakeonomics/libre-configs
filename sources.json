@@ -59,8 +59,8 @@
   "url": "https://gidroksi.fun/free",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 77,
-  "lastAt": "2026-12-11T03:01:23.821Z"
+  "lastCount": 71,
+  "lastAt": "2026-12-11T04:01:29.280Z"
  },
  {
   "id": "v2keys",
@@ -86,8 +86,8 @@
   "url": "https://hub.mos.ru/kfwl/auto/-/raw/main/wl",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 9,
-  "lastAt": "2026-12-11T03:01:23.821Z"
+  "lastCount": 0,
+  "lastAt": "2026-12-11T04:01:29.280Z"
  },
  {
   "id": "github-com",
@@ -95,7 +95,7 @@
   "url": "https://github.com/Remiuc0ff/vpn-hiddifycode/raw/refs/heads/main/sigridforum",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 182,
-  "lastAt": "2026-12-11T03:31:08.377Z"
+  "lastCount": 156,
+  "lastAt": "2026-12-11T04:01:29.280Z"
  }
 ]
