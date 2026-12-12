@@ -41,8 +41,8 @@
   "url": "https://sub.vlessfo.ru/vlessforu/working_configs.txt",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 0,
-  "lastAt": "2026-12-12T07:31:12.358Z"
+  "lastCount": 255,
+  "lastAt": "2026-12-12T07:50:39.905Z"
  },
  {
   "id": "raw-githubusercontent-",
@@ -95,7 +95,7 @@
   "url": "https://github.com/Remiuc0ff/vpn-hiddifycode/raw/refs/heads/main/sigridforum",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 25,
-  "lastAt": "2026-12-12T06:31:09.561Z"
+  "lastCount": 24,
+  "lastAt": "2026-12-12T07:50:39.905Z"
  }
 ]
