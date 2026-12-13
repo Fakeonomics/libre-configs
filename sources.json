@@ -5,8 +5,8 @@
   "url": "https://raw.githubusercontent.com/s0ulcoil/HavenVPN/refs/heads/main/Haven",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 66,
-  "lastAt": "2026-12-13T17:31:09.698Z"
+  "lastCount": 48,
+  "lastAt": "2026-12-13T18:31:06.896Z"
  },
  {
   "id": "mixer",
@@ -41,8 +41,8 @@
   "url": "https://sub.vlessfo.ru/vlessforu/working_configs.txt",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 169,
-  "lastAt": "2026-12-13T17:31:09.698Z"
+  "lastCount": 203,
+  "lastAt": "2026-12-13T18:31:06.896Z"
  },
  {
   "id": "raw-githubusercontent-",
@@ -59,8 +59,8 @@
   "url": "https://gidroksi.fun/free",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 8,
-  "lastAt": "2026-12-13T18:01:17.128Z"
+  "lastCount": 7,
+  "lastAt": "2026-12-13T18:31:06.896Z"
  },
  {
   "id": "v2keys",
@@ -68,8 +68,8 @@
   "url": "https://v2keys.aeryxvpn.workers.dev",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 130,
-  "lastAt": "2026-12-13T17:31:09.698Z"
+  "lastCount": 138,
+  "lastAt": "2026-12-13T18:31:06.896Z"
  },
  {
   "id": "freetg-sub-main-layero",
@@ -95,7 +95,7 @@
   "url": "https://github.com/Remiuc0ff/vpn-hiddifycode/raw/refs/heads/main/sigridforum",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 215,
-  "lastAt": "2026-12-13T18:01:17.128Z"
+  "lastCount": 61,
+  "lastAt": "2026-12-13T18:31:06.896Z"
  }
 ]
