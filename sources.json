@@ -5,8 +5,8 @@
   "url": "https://raw.githubusercontent.com/s0ulcoil/HavenVPN/refs/heads/main/Haven",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 31,
-  "lastAt": "2026-12-13T09:01:17.365Z"
+  "lastCount": 0,
+  "lastAt": "2026-12-13T09:31:03.144Z"
  },
  {
   "id": "mixer",
@@ -95,7 +95,7 @@
   "url": "https://github.com/Remiuc0ff/vpn-hiddifycode/raw/refs/heads/main/sigridforum",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 1,
-  "lastAt": "2026-12-13T08:01:23.059Z"
+  "lastCount": 39,
+  "lastAt": "2026-12-13T09:31:03.144Z"
  }
 ]
