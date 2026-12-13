@@ -14,8 +14,8 @@
   "url": "https://raw.githubusercontent.com/PizdukMod/PizdukVPN/refs/heads/main/Mixer",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 186,
-  "lastAt": "2026-12-11T08:31:07.022Z"
+  "lastCount": 113,
+  "lastAt": "2026-12-13T00:01:28.691Z"
  },
  {
   "id": "goose",
@@ -59,8 +59,8 @@
   "url": "https://gidroksi.fun/free",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 53,
-  "lastAt": "2026-12-12T23:31:03.406Z"
+  "lastCount": 38,
+  "lastAt": "2026-12-13T00:01:28.691Z"
  },
  {
   "id": "v2keys",
@@ -95,7 +95,7 @@
   "url": "https://github.com/Remiuc0ff/vpn-hiddifycode/raw/refs/heads/main/sigridforum",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 16,
-  "lastAt": "2026-12-12T23:31:03.406Z"
+  "lastCount": 25,
+  "lastAt": "2026-12-13T00:01:28.691Z"
  }
 ]
