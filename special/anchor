@@ -1,8 +1,9 @@
 #profile-title: .Libere VPN | @IFakeNews
 #support-url: https://t.me/IFakeNews
 #profile-update-interval: 1
-#announce: последнее обновление : 13.12.26 17:30 МСК | перед подключением проверяйте пинг - 🕒 | не работает? обновите - ↻ | используйте в Hiddify | https://t.me/IFakeNews
-#updated: 2026-12-13T14:30:53Z
+#keep-top: 50
+#announce: последнее обновление : 13.12.26 17:38 МСК | перед подключением проверяйте пинг - 🕒 | не работает? обновите - ↻ | используйте в Hiddify | https://t.me/IFakeNews
+#updated: 2026-12-13T14:38:56Z
 #count: 236
 vless://44ae52b9-76fc-444d-8e43-186b4384b80a@86.54.28.75:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=www.apple.com&fp=chrome&pbk=PryGoq51ilG0eLUPl9i0xCvmk1xpwkyFSr_tG4GNLlU&sid=1d86d17709852910&spx=%2F#🇬🇧 Великобритания | @IFakeNews
 vless://3716f057-f2d3-4924-8998-7a5729af7304@81.90.17.116:777?encryption=none&security=reality&sni=it.nvidia.com&pbk=gZOtLZfYWKRYVhsOy4Ks9-mxZRxRyQ3BTpSUOsKafyU&sid=8a0cce76&fp=safari&type=grpc#🇮🇶 Ирак | @IFakeNews
