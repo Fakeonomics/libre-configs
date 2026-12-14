@@ -1,6 +1,6 @@
 [
  {
-  "at": "2026-12-05T13:30:59.227Z",
+  "at": "2026-12-14T16:18:28.942Z",
   "msg": "update",
   "n": 11,
   "names": [
@@ -15,70 +15,6 @@
    "freetg-sub-main.layero.app",
    "hub.mos.ru",
    "github.com"
-  ]
- },
- {
-  "at": "2026-12-05T12:58:25.117Z",
-  "msg": "update",
-  "n": 10,
-  "names": [
-   "HavenVPN",
-   "Mixer",
-   "Goose",
-   "Steklo",
-   "sub.vlessfo.ru",
-   "vpnparser",
-   "gidroksi.fun",
-   "V2keys",
-   "freetg-sub-main.layero.app",
-   "hub.mos.ru"
-  ]
- },
- {
-  "at": "2026-12-05T12:55:48.784Z",
-  "msg": "update",
-  "n": 9,
-  "names": [
-   "HavenVPN",
-   "Mixer",
-   "Goose",
-   "Steklo",
-   "sub.vlessfo.ru",
-   "vpnparser",
-   "gidroksi.fun",
-   "V2keys",
-   "freetg-sub-main.layero.app"
-  ]
- },
- {
-  "at": "2026-12-05T12:54:13.359Z",
-  "msg": "update",
-  "n": 8,
-  "names": [
-   "HavenVPN",
-   "Mixer",
-   "Goose",
-   "Steklo",
-   "sub.vlessfo.ru",
-   "vpnparser",
-   "gidroksi.fun",
-   "V2keys"
-  ]
- },
- {
-  "at": "2026-12-05T12:53:37.382Z",
-  "msg": "update",
-  "n": 9,
-  "names": [
-   "HavenVPN",
-   "Mixer",
-   "Goose",
-   "Steklo",
-   "sub.vlessfo.ru",
-   "vpnparser",
-   "gidroksi.fun",
-   "V2keys",
-   "raw.githubusercontent.com"
   ]
  }
 ]
