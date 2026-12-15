@@ -14,8 +14,8 @@
   "url": "https://raw.githubusercontent.com/PizdukMod/PizdukVPN/refs/heads/main/Mixer",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 254,
-  "lastAt": "2026-12-15T04:31:15.309Z"
+  "lastCount": 0,
+  "lastAt": "2026-12-15T04:38:02.523Z"
  },
  {
   "id": "goose",
@@ -23,8 +23,8 @@
   "url": "https://raw.githubusercontent.com/gooseteam-hackers/freevpn-cracks/refs/heads/main/subscription_auto.txt",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 56,
-  "lastAt": "2026-12-14T16:18:28.446Z"
+  "lastCount": 0,
+  "lastAt": "2026-12-15T04:38:02.523Z"
  },
  {
   "id": "steklo",
@@ -32,8 +32,8 @@
   "url": "https://raw.githubusercontent.com/OceaniaVPN/StekloVPN/refs/heads/main/configs/okeania_auto.txt",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 1,
-  "lastAt": "2026-12-03T06:31:04.014Z"
+  "lastCount": 0,
+  "lastAt": "2026-12-15T04:38:02.523Z"
  },
  {
   "id": "sub-vlessfo-ru",
@@ -41,8 +41,8 @@
   "url": "https://sub.vlessfo.ru/vlessforu/working_configs.txt",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 452,
-  "lastAt": "2026-12-15T04:01:23.169Z"
+  "lastCount": 0,
+  "lastAt": "2026-12-15T04:38:02.523Z"
  },
  {
   "id": "raw-githubusercontent-",
@@ -50,8 +50,8 @@
   "url": "https://raw.githubusercontent.com/h84509253-netizen/vpnparser/main/all_base64.txt",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 167,
-  "lastAt": "2026-12-08T03:36:37.812Z"
+  "lastCount": 0,
+  "lastAt": "2026-12-15T04:38:02.523Z"
  },
  {
   "id": "gidroksi",
@@ -68,8 +68,8 @@
   "url": "https://v2keys.aeryxvpn.workers.dev",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 850,
-  "lastAt": "2026-12-15T04:31:15.309Z"
+  "lastCount": 0,
+  "lastAt": "2026-12-15T04:38:02.523Z"
  },
  {
   "id": "freetg-sub-main-layero",
@@ -86,8 +86,8 @@
   "url": "https://hub.mos.ru/kfwl/auto/-/raw/main/wl",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 11,
-  "lastAt": "2026-12-15T04:31:15.309Z"
+  "lastCount": 0,
+  "lastAt": "2026-12-15T04:38:02.523Z"
  },
  {
   "id": "github-com",
@@ -95,7 +95,7 @@
   "url": "https://github.com/Remiuc0ff/vpn-hiddifycode/raw/refs/heads/main/sigridforum",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 102,
-  "lastAt": "2026-12-15T04:31:15.309Z"
+  "lastCount": 0,
+  "lastAt": "2026-12-15T04:38:02.523Z"
  }
 ]
