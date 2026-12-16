@@ -14,8 +14,8 @@
   "url": "https://raw.githubusercontent.com/PizdukMod/PizdukVPN/refs/heads/main/Mixer",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 0,
-  "lastAt": "2026-12-16T02:31:07.574Z"
+  "lastCount": 228,
+  "lastAt": "2026-12-16T03:01:32.389Z"
  },
  {
   "id": "goose",
@@ -23,8 +23,8 @@
   "url": "https://raw.githubusercontent.com/gooseteam-hackers/freevpn-cracks/refs/heads/main/subscription_auto.txt",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 0,
-  "lastAt": "2026-12-16T02:31:07.574Z"
+  "lastCount": 80,
+  "lastAt": "2026-12-16T03:01:32.389Z"
  },
  {
   "id": "steklo",
@@ -32,8 +32,8 @@
   "url": "https://raw.githubusercontent.com/OceaniaVPN/StekloVPN/refs/heads/main/configs/okeania_auto.txt",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 0,
-  "lastAt": "2026-12-16T02:31:07.574Z"
+  "lastCount": 1,
+  "lastAt": "2026-12-16T03:01:32.389Z"
  },
  {
   "id": "sub-vlessfo-ru",
@@ -41,8 +41,8 @@
   "url": "https://sub.vlessfo.ru/vlessforu/working_configs.txt",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 0,
-  "lastAt": "2026-12-16T02:31:07.574Z"
+  "lastCount": 456,
+  "lastAt": "2026-12-16T03:01:32.389Z"
  },
  {
   "id": "raw-githubusercontent-",
@@ -50,8 +50,8 @@
   "url": "https://raw.githubusercontent.com/h84509253-netizen/vpnparser/main/all_base64.txt",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 0,
-  "lastAt": "2026-12-16T02:31:07.574Z"
+  "lastCount": 167,
+  "lastAt": "2026-12-16T03:01:32.389Z"
  },
  {
   "id": "gidroksi",
@@ -59,8 +59,8 @@
   "url": "https://gidroksi.fun/free",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 43,
-  "lastAt": "2026-12-16T01:31:14.094Z"
+  "lastCount": 53,
+  "lastAt": "2026-12-16T03:01:32.389Z"
  },
  {
   "id": "v2keys",
@@ -68,8 +68,8 @@
   "url": "https://v2keys.aeryxvpn.workers.dev",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 0,
-  "lastAt": "2026-12-16T02:31:07.574Z"
+  "lastCount": 452,
+  "lastAt": "2026-12-16T03:01:32.389Z"
  },
  {
   "id": "freetg-sub-main-layero",
@@ -86,8 +86,8 @@
   "url": "https://hub.mos.ru/kfwl/auto/-/raw/main/wl",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 0,
-  "lastAt": "2026-12-16T02:31:07.574Z"
+  "lastCount": 13,
+  "lastAt": "2026-12-16T03:01:32.389Z"
  },
  {
   "id": "github-com",
@@ -95,7 +95,7 @@
   "url": "https://github.com/Remiuc0ff/vpn-hiddifycode/raw/refs/heads/main/sigridforum",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 0,
-  "lastAt": "2026-12-16T02:31:07.574Z"
+  "lastCount": 64,
+  "lastAt": "2026-12-16T03:01:32.389Z"
  }
 ]
