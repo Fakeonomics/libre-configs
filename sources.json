@@ -4,7 +4,7 @@
     "name": "HavenVPN",
     "url": "https://raw.githubusercontent.com/s0ulcoil/HavenVPN/refs/heads/main/Haven",
     "tier": "both",
-    "enabled": 1,
+    "enabled": 0,
     "lastCount": 0,
     "lastAt": "2026-12-18T17:31:11.351Z"
   },
