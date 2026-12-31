@@ -1,8 +1,8 @@
 [
  {
-  "at": "2026-12-31T13:11:32.080Z",
+  "at": "2026-12-31T13:13:00.226Z",
   "msg": "update",
-  "n": 12,
+  "n": 13,
   "names": [
    "Mixer",
    "Goose",
@@ -15,7 +15,8 @@
    "hub.mos.ru",
    "github.com",
    "raw.githubusercontent.com",
-   "github.com"
+   "github.com",
+   "raw.githubusercontent.com"
   ]
  }
 ]
