@@ -4,105 +4,135 @@
   "name": "PizdukVPN Миксер❄️",
   "url": "https://raw.githubusercontent.com/PizdukMod/PizdukVPN/refs/heads/main/Mixer",
   "tier": "anchor",
-  "enabled": 1
+  "enabled": 1,
+  "lastCount": 129,
+  "lastAt": "2026-12-31T21:58:13.125Z"
  },
  {
   "id": "goose",
   "name": "Goose",
   "url": "https://raw.githubusercontent.com/gooseteam-hackers/freevpn-cracks/refs/heads/main/subscription_auto.txt",
   "tier": "anchor",
-  "enabled": 1
+  "enabled": 1,
+  "lastCount": 170,
+  "lastAt": "2026-12-31T21:58:13.125Z"
  },
  {
   "id": "steklo",
   "name": "Оюновите подписку @free_vpn123456",
   "url": "https://raw.githubusercontent.com/OceaniaVPN/StekloVPN/refs/heads/main/configs/okeania_auto.txt",
   "tier": "anchor",
-  "enabled": 1
+  "enabled": 1,
+  "lastCount": 1,
+  "lastAt": "2026-12-31T21:58:13.125Z"
  },
  {
   "id": "sub-vlessfo-ru",
   "name": "Tg: Vlessforu ❤️ FREE",
   "url": "https://sub.vlessfo.ru/vlessforu/working_configs.txt",
   "tier": "anchor",
-  "enabled": 1
+  "enabled": 1,
+  "lastCount": 162,
+  "lastAt": "2026-12-31T21:58:13.125Z"
  },
  {
   "id": "vpnparser",
   "name": "vpnparser",
   "url": "https://raw.githubusercontent.com/h84509253-netizen/vpnparser/main/all_base64.txt",
   "tier": "anchor",
-  "enabled": 1
+  "enabled": 1,
+  "lastCount": 164,
+  "lastAt": "2026-12-31T21:58:13.125Z"
  },
  {
   "id": "gidroksi",
   "name": "gidroksi.fun",
   "url": "https://gidroksi.fun/free",
   "tier": "both",
-  "enabled": 1
+  "enabled": 1,
+  "lastCount": 22,
+  "lastAt": "2026-12-31T21:58:13.125Z"
  },
  {
   "id": "v2keys",
   "name": "V2keys",
   "url": "https://v2keys.aeryxvpn.workers.dev/",
   "tier": "both",
-  "enabled": 1
+  "enabled": 1,
+  "lastCount": 266,
+  "lastAt": "2026-12-31T21:58:13.125Z"
  },
  {
   "id": "freetg-sub-main-layero",
   "name": "freetg-sub-main.layero.app",
   "url": "https://freetg-sub-main.layero.app/subs/wl.txt",
   "tier": "both",
-  "enabled": 1
+  "enabled": 1,
+  "lastCount": 37,
+  "lastAt": "2026-12-31T21:58:13.125Z"
  },
  {
   "id": "hub-mos-ru",
   "name": "hub.mos.ru",
   "url": "https://hub.mos.ru/kfwl/auto/-/raw/main/wl",
   "tier": "anchor",
-  "enabled": 1
+  "enabled": 1,
+  "lastCount": 30,
+  "lastAt": "2026-12-31T21:58:13.125Z"
  },
  {
   "id": "svastonov-v2-2",
   "name": "V2Ключи 2.0",
   "url": "https://raw.githubusercontent.com/Svastonov1488/V2-2.0/main/output/subscription.txt",
   "tier": "both",
-  "enabled": 1
+  "enabled": 1,
+  "lastCount": 1,
+  "lastAt": "2026-12-31T21:58:13.125Z"
  },
  {
   "id": "novavpn",
   "name": "🎄NOVA VPN🎄",
   "url": "https://raw.githubusercontent.com/novavpnfree/Nova-vpn/main/happ.txt",
   "tier": "both",
-  "enabled": 1
+  "enabled": 1,
+  "lastCount": 204,
+  "lastAt": "2026-12-31T21:58:13.125Z"
  },
  {
   "id": "hiddify-subs",
   "name": "HiddifySubs-VlessKeys",
   "url": "https://raw.githubusercontent.com/terik21/HiddifySubs-VlessKeys/main/main",
   "tier": "both",
-  "enabled": 1
+  "enabled": 1,
+  "lastCount": 6,
+  "lastAt": "2026-12-31T21:58:13.125Z"
  },
  {
   "id": "zloy-mix",
   "name": "Steklo VPN Mix 💎",
   "url": "https://whitelist-free-zloy201107.apruxdomain.online/mix.txt",
   "tier": "anchor",
-  "enabled": 1
+  "enabled": 1,
+  "lastCount": 404,
+  "lastAt": "2026-12-31T21:58:13.125Z"
  },
  {
   "id": "splatedk-vless",
   "name": "splatedk-web",
   "url": "https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs/heads/main/subscriptions/vless.txt",
   "tier": "both",
-  "enabled": 1
+  "enabled": 1,
+  "lastCount": 108,
+  "lastAt": "2026-12-31T21:58:13.125Z"
  },
  {
   "id": "splatedk-whitelist",
   "name": "Splate VPN · Белые списки (БС)",
   "url": "https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs/heads/main/subscriptions/whitelist.txt",
   "tier": "anchor",
-  "enabled": 1
+  "enabled": 1,
+  "lastCount": 1483,
+  "lastAt": "2026-12-31T21:58:13.125Z"
  },
  {
   "id": "raw-githubusercontent-",
@@ -110,7 +140,8 @@
   "url": "https://raw.githubusercontent.com/iseeyoou26-wq/CryNet-SysTems-VPN-vless/main/subscriptions/vless_all.txt",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 0
+  "lastCount": 36,
+  "lastAt": "2026-12-31T21:58:13.125Z"
  },
  {
   "id": "hub-mos-ru-2",
@@ -118,6 +149,7 @@
   "url": "https://hub.mos.ru/rkp/subs/-/raw/main/wl",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 0
+  "lastCount": 30,
+  "lastAt": "2026-12-31T21:58:13.125Z"
  }
 ]
