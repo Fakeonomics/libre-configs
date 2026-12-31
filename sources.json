@@ -116,5 +116,12 @@
   "url": "https://raw.githubusercontent.com/novavpnfree/Nova-vpn/main/happ.txt?utm_source=chatgpt.com#%F0%9F%8E%84NOVA%20VPN%F0%9F%8E%84",
   "tier": "anchor",
   "enabled": 1
+ },
+ {
+  "id": "raw-githubusercontent--5",
+  "name": "raw.githubusercontent.com",
+  "url": "https://raw.githubusercontent.com/Svastonov1488/V2-2.0/main/output/subscription.txt#V2%D0%9A%D0%BB%D1%8E%D1%87%D0%B8%202.0",
+  "tier": "both",
+  "enabled": 1
  }
 ]
