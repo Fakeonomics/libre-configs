@@ -1,8 +1,8 @@
 [
  {
-  "at": "2026-12-31T13:03:13.979Z",
+  "at": "2026-12-31T13:11:32.080Z",
   "msg": "update",
-  "n": 11,
+  "n": 12,
   "names": [
    "Mixer",
    "Goose",
@@ -14,7 +14,8 @@
    "freetg-sub-main.layero.app",
    "hub.mos.ru",
    "github.com",
-   "raw.githubusercontent.com"
+   "raw.githubusercontent.com",
+   "github.com"
   ]
  }
 ]
