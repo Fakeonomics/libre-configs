@@ -109,5 +109,12 @@
   "url": "https://raw.githubusercontent.com/Korol5028/sub-aggregator/main/output/xray.json#SUB-AGGREGATOR",
   "tier": "anchor",
   "enabled": 1
+ },
+ {
+  "id": "raw-githubusercontent--4",
+  "name": "raw.githubusercontent.com",
+  "url": "https://raw.githubusercontent.com/novavpnfree/Nova-vpn/main/happ.txt?utm_source=chatgpt.com#%F0%9F%8E%84NOVA%20VPN%F0%9F%8E%84",
+  "tier": "anchor",
+  "enabled": 1
  }
 ]
