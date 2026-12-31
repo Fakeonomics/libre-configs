@@ -82,5 +82,19 @@
     "url": "https://raw.githubusercontent.com/terik21/HiddifySubs-VlessKeys/main/main",
     "tier": "both",
     "enabled": 1
+  },
+  {
+    "id": "zloy-mix",
+    "name": "Steklo VPN Mix 💎",
+    "url": "https://whitelist-free-zloy201107.apruxdomain.online/mix.txt",
+    "tier": "anchor",
+    "enabled": 1
+  },
+  {
+    "id": "splatedk-vless",
+    "name": "splatedk-web",
+    "url": "https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs/heads/main/subscriptions/vless.txt",
+    "tier": "both",
+    "enabled": 1
   }
 ]
