@@ -1,107 +1,115 @@
 [
-  {
-    "id": "mixer",
-    "name": "PizdukVPN Миксер❄️",
-    "url": "https://raw.githubusercontent.com/PizdukMod/PizdukVPN/refs/heads/main/Mixer",
-    "tier": "anchor",
-    "enabled": 1
-  },
-  {
-    "id": "goose",
-    "name": "Goose",
-    "url": "https://raw.githubusercontent.com/gooseteam-hackers/freevpn-cracks/refs/heads/main/subscription_auto.txt",
-    "tier": "anchor",
-    "enabled": 1
-  },
-  {
-    "id": "steklo",
-    "name": "Оюновите подписку @free_vpn123456",
-    "url": "https://raw.githubusercontent.com/OceaniaVPN/StekloVPN/refs/heads/main/configs/okeania_auto.txt",
-    "tier": "anchor",
-    "enabled": 1
-  },
-  {
-    "id": "sub-vlessfo-ru",
-    "name": "Tg: Vlessforu ❤️ FREE",
-    "url": "https://sub.vlessfo.ru/vlessforu/working_configs.txt",
-    "tier": "anchor",
-    "enabled": 1
-  },
-  {
-    "id": "vpnparser",
-    "name": "vpnparser",
-    "url": "https://raw.githubusercontent.com/h84509253-netizen/vpnparser/main/all_base64.txt",
-    "tier": "anchor",
-    "enabled": 1
-  },
-  {
-    "id": "gidroksi",
-    "name": "gidroksi.fun",
-    "url": "https://gidroksi.fun/free",
-    "tier": "both",
-    "enabled": 1
-  },
-  {
-    "id": "v2keys",
-    "name": "V2keys",
-    "url": "https://v2keys.aeryxvpn.workers.dev/",
-    "tier": "both",
-    "enabled": 1
-  },
-  {
-    "id": "freetg-sub-main-layero",
-    "name": "freetg-sub-main.layero.app",
-    "url": "https://freetg-sub-main.layero.app/subs/wl.txt",
-    "tier": "both",
-    "enabled": 1
-  },
-  {
-    "id": "hub-mos-ru",
-    "name": "hub.mos.ru",
-    "url": "https://hub.mos.ru/kfwl/auto/-/raw/main/wl",
-    "tier": "anchor",
-    "enabled": 1
-  },
-  {
-    "id": "svastonov-v2-2",
-    "name": "V2Ключи 2.0",
-    "url": "https://raw.githubusercontent.com/Svastonov1488/V2-2.0/main/output/subscription.txt",
-    "tier": "both",
-    "enabled": 1
-  },
-  {
-    "id": "novavpn",
-    "name": "🎄NOVA VPN🎄",
-    "url": "https://raw.githubusercontent.com/novavpnfree/Nova-vpn/main/happ.txt",
-    "tier": "both",
-    "enabled": 1
-  },
-  {
-    "id": "hiddify-subs",
-    "name": "HiddifySubs-VlessKeys",
-    "url": "https://raw.githubusercontent.com/terik21/HiddifySubs-VlessKeys/main/main",
-    "tier": "both",
-    "enabled": 1
-  },
-  {
-    "id": "zloy-mix",
-    "name": "Steklo VPN Mix 💎",
-    "url": "https://whitelist-free-zloy201107.apruxdomain.online/mix.txt",
-    "tier": "anchor",
-    "enabled": 1
-  },
-  {
-    "id": "splatedk-vless",
-    "name": "splatedk-web",
-    "url": "https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs/heads/main/subscriptions/vless.txt",
-    "tier": "both",
-    "enabled": 1
-  },
-  {
-    "id": "splatedk-whitelist",
-    "name": "Splate VPN · Белые списки (БС)",
-    "url": "https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs/heads/main/subscriptions/whitelist.txt",
-    "tier": "anchor",
-    "enabled": 1
-  }
+ {
+  "id": "mixer",
+  "name": "PizdukVPN Миксер❄️",
+  "url": "https://raw.githubusercontent.com/PizdukMod/PizdukVPN/refs/heads/main/Mixer",
+  "tier": "anchor",
+  "enabled": 1
+ },
+ {
+  "id": "goose",
+  "name": "Goose",
+  "url": "https://raw.githubusercontent.com/gooseteam-hackers/freevpn-cracks/refs/heads/main/subscription_auto.txt",
+  "tier": "anchor",
+  "enabled": 1
+ },
+ {
+  "id": "steklo",
+  "name": "Оюновите подписку @free_vpn123456",
+  "url": "https://raw.githubusercontent.com/OceaniaVPN/StekloVPN/refs/heads/main/configs/okeania_auto.txt",
+  "tier": "anchor",
+  "enabled": 1
+ },
+ {
+  "id": "sub-vlessfo-ru",
+  "name": "Tg: Vlessforu ❤️ FREE",
+  "url": "https://sub.vlessfo.ru/vlessforu/working_configs.txt",
+  "tier": "anchor",
+  "enabled": 1
+ },
+ {
+  "id": "vpnparser",
+  "name": "vpnparser",
+  "url": "https://raw.githubusercontent.com/h84509253-netizen/vpnparser/main/all_base64.txt",
+  "tier": "anchor",
+  "enabled": 1
+ },
+ {
+  "id": "gidroksi",
+  "name": "gidroksi.fun",
+  "url": "https://gidroksi.fun/free",
+  "tier": "both",
+  "enabled": 1
+ },
+ {
+  "id": "v2keys",
+  "name": "V2keys",
+  "url": "https://v2keys.aeryxvpn.workers.dev/",
+  "tier": "both",
+  "enabled": 1
+ },
+ {
+  "id": "freetg-sub-main-layero",
+  "name": "freetg-sub-main.layero.app",
+  "url": "https://freetg-sub-main.layero.app/subs/wl.txt",
+  "tier": "both",
+  "enabled": 1
+ },
+ {
+  "id": "hub-mos-ru",
+  "name": "hub.mos.ru",
+  "url": "https://hub.mos.ru/kfwl/auto/-/raw/main/wl",
+  "tier": "anchor",
+  "enabled": 1
+ },
+ {
+  "id": "svastonov-v2-2",
+  "name": "V2Ключи 2.0",
+  "url": "https://raw.githubusercontent.com/Svastonov1488/V2-2.0/main/output/subscription.txt",
+  "tier": "both",
+  "enabled": 1
+ },
+ {
+  "id": "novavpn",
+  "name": "🎄NOVA VPN🎄",
+  "url": "https://raw.githubusercontent.com/novavpnfree/Nova-vpn/main/happ.txt",
+  "tier": "both",
+  "enabled": 1
+ },
+ {
+  "id": "hiddify-subs",
+  "name": "HiddifySubs-VlessKeys",
+  "url": "https://raw.githubusercontent.com/terik21/HiddifySubs-VlessKeys/main/main",
+  "tier": "both",
+  "enabled": 1
+ },
+ {
+  "id": "zloy-mix",
+  "name": "Steklo VPN Mix 💎",
+  "url": "https://whitelist-free-zloy201107.apruxdomain.online/mix.txt",
+  "tier": "anchor",
+  "enabled": 1
+ },
+ {
+  "id": "splatedk-vless",
+  "name": "splatedk-web",
+  "url": "https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs/heads/main/subscriptions/vless.txt",
+  "tier": "both",
+  "enabled": 1
+ },
+ {
+  "id": "splatedk-whitelist",
+  "name": "Splate VPN · Белые списки (БС)",
+  "url": "https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs/heads/main/subscriptions/whitelist.txt",
+  "tier": "anchor",
+  "enabled": 1
+ },
+ {
+  "id": "raw-githubusercontent-",
+  "name": "raw.githubusercontent.com",
+  "url": "https://raw.githubusercontent.com/iseeyoou26-wq/CryNet-SysTems-VPN-vless/main/subscriptions/vless_all.txt",
+  "tier": "both",
+  "enabled": 1,
+  "lastCount": 0
+ }
 ]
