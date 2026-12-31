@@ -111,5 +111,13 @@
   "tier": "both",
   "enabled": 1,
   "lastCount": 0
+ },
+ {
+  "id": "hub-mos-ru-2",
+  "name": "hub.mos.ru",
+  "url": "https://hub.mos.ru/rkp/subs/-/raw/main/wl",
+  "tier": "both",
+  "enabled": 1,
+  "lastCount": 0
  }
 ]
