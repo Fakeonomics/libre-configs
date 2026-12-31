@@ -77,8 +77,8 @@
   "url": "https://hub.mos.ru/kfwl/auto/-/raw/main/wl",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 30,
-  "lastAt": "2026-12-31T21:58:13.125Z"
+  "lastCount": 24,
+  "lastAt": "2026-12-31T23:05:27.664Z"
  },
  {
   "id": "svastonov-v2-2",
@@ -113,8 +113,8 @@
   "url": "https://whitelist-free-zloy201107.apruxdomain.online/mix.txt",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 398,
-  "lastAt": "2026-12-31T22:30:27.305Z"
+  "lastCount": 425,
+  "lastAt": "2026-12-31T23:05:27.664Z"
  },
  {
   "id": "splatedk-vless",
@@ -140,8 +140,8 @@
   "url": "https://raw.githubusercontent.com/iseeyoou26-wq/CryNet-SysTems-VPN-vless/main/subscriptions/vless_all.txt",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 36,
-  "lastAt": "2026-12-31T21:58:13.125Z"
+  "lastCount": 37,
+  "lastAt": "2026-12-31T23:05:27.664Z"
  },
  {
   "id": "hub-mos-ru-2",
@@ -149,7 +149,7 @@
   "url": "https://hub.mos.ru/rkp/subs/-/raw/main/wl",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 30,
-  "lastAt": "2026-12-31T21:58:13.125Z"
+  "lastCount": 24,
+  "lastAt": "2026-12-31T23:05:27.664Z"
  }
 ]
