@@ -96,5 +96,12 @@
     "url": "https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs/heads/main/subscriptions/vless.txt",
     "tier": "both",
     "enabled": 1
+  },
+  {
+    "id": "splatedk-whitelist",
+    "name": "Splate VPN · Белые списки (БС)",
+    "url": "https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs/heads/main/subscriptions/whitelist.txt",
+    "tier": "anchor",
+    "enabled": 1
   }
 ]
