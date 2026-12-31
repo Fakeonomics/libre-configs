@@ -1,9 +1,9 @@
-#profile-title: .Libere VPN
+#profile-title: .Libere Puck
 #support-url: https://t.me/IFakeNews
 #profile-update-interval: 1
 #keep-top: 20
-#announce: последнее обновление : 31.12.26 16:38 МСК | перед подключением проверяйте пинг - 🕒 | не работает? обновите - ↻ | используйте в Hiddify | https://t.me/IFakeNews
-#updated: 2026-12-31T13:38:50Z
+#announce: последнее обновление : 31.12.26 16:43 МСК | перед подключением проверяйте пинг - 🕒 | не работает? обновите - ↻ | используйте в Hiddify | https://t.me/IFakeNews
+#updated: 2026-12-31T13:43:48Z
 #count: 242
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@167.17.64.42:8443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=adfstat.yandex.ru&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fm=%7B%22tcp%22%3A%5B%7B%22settings%22%3A%7B%22delay%22%3A%220-1%22%2C%22length%22%3A%222%22%2C%22packets%22%3A%22tlshello%22%7D%2C%22type%22%3A%22fragment%22%7D%5D%7D#🇪🇺 Proxy-42
 vless://03a3cf71-2b90-42e6-abad-507af2c82031@fpqzycs.asldhdasc.co.uk:443?type=ws&security=tls&encryption=none&sni=kq32092d17.b-cdn.net&fp=chrome&alpn=http%2F1.1&path=%2Fa8a0a09a769d&host=kq32092d17.b-cdn.net#🇪🇺 Proxy-167
