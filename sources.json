@@ -102,5 +102,12 @@
   "url": "https://github.com/terik21/HiddifySubs-VlessKeys/raw/refs/heads/main/main",
   "tier": "both",
   "enabled": 1
+ },
+ {
+  "id": "raw-githubusercontent--3",
+  "name": "raw.githubusercontent.com",
+  "url": "https://raw.githubusercontent.com/Korol5028/sub-aggregator/main/output/xray.json#SUB-AGGREGATOR",
+  "tier": "anchor",
+  "enabled": 1
  }
 ]
