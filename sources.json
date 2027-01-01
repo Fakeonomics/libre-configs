@@ -50,8 +50,8 @@
   "url": "https://gidroksi.fun/free",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 52,
-  "lastAt": "2027-01-01T05:20:27.518Z"
+  "lastCount": 53,
+  "lastAt": "2027-01-01T05:55:26.743Z"
  },
  {
   "id": "v2keys",
@@ -140,8 +140,8 @@
   "url": "https://raw.githubusercontent.com/iseeyoou26-wq/CryNet-SysTems-VPN-vless/main/subscriptions/vless_all.txt",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 100,
-  "lastAt": "2027-01-01T05:20:27.518Z"
+  "lastCount": 24,
+  "lastAt": "2027-01-01T05:55:26.743Z"
  },
  {
   "id": "hub-mos-ru-2",
