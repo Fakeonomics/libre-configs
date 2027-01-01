@@ -59,8 +59,8 @@
   "url": "https://v2keys.aeryxvpn.workers.dev/",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 174,
-  "lastAt": "2027-01-01T18:40:28.501Z"
+  "lastCount": 106,
+  "lastAt": "2027-01-01T19:15:28.472Z"
  },
  {
   "id": "freetg-sub-main-layero",
@@ -77,8 +77,8 @@
   "url": "https://hub.mos.ru/kfwl/auto/-/raw/main/wl",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 19,
-  "lastAt": "2027-01-01T18:05:27.139Z"
+  "lastCount": 20,
+  "lastAt": "2027-01-01T19:15:28.472Z"
  },
  {
   "id": "svastonov-v2-2",
@@ -113,8 +113,8 @@
   "url": "https://whitelist-free-zloy201107.apruxdomain.online/mix.txt",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 305,
-  "lastAt": "2027-01-01T18:05:27.139Z"
+  "lastCount": 321,
+  "lastAt": "2027-01-01T19:15:28.472Z"
  },
  {
   "id": "splatedk-vless",
@@ -149,7 +149,7 @@
   "url": "https://hub.mos.ru/rkp/subs/-/raw/main/wl",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 19,
-  "lastAt": "2027-01-01T18:05:27.139Z"
+  "lastCount": 20,
+  "lastAt": "2027-01-01T19:15:28.472Z"
  }
 ]
