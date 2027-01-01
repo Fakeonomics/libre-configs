@@ -32,8 +32,8 @@
   "url": "https://sub.vlessfo.ru/vlessforu/working_configs.txt",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 165,
-  "lastAt": "2027-01-01T16:55:28.673Z"
+  "lastCount": 159,
+  "lastAt": "2027-01-01T18:05:27.139Z"
  },
  {
   "id": "vpnparser",
@@ -77,8 +77,8 @@
   "url": "https://hub.mos.ru/kfwl/auto/-/raw/main/wl",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 18,
-  "lastAt": "2027-01-01T16:55:28.673Z"
+  "lastCount": 19,
+  "lastAt": "2027-01-01T18:05:27.139Z"
  },
  {
   "id": "svastonov-v2-2",
@@ -95,8 +95,8 @@
   "url": "https://raw.githubusercontent.com/novavpnfree/Nova-vpn/main/happ.txt",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 315,
-  "lastAt": "2027-01-01T09:25:25.360Z"
+  "lastCount": 181,
+  "lastAt": "2027-01-01T18:05:27.139Z"
  },
  {
   "id": "hiddify-subs",
@@ -113,8 +113,8 @@
   "url": "https://whitelist-free-zloy201107.apruxdomain.online/mix.txt",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 311,
-  "lastAt": "2027-01-01T17:30:28.748Z"
+  "lastCount": 305,
+  "lastAt": "2027-01-01T18:05:27.139Z"
  },
  {
   "id": "splatedk-vless",
@@ -149,7 +149,7 @@
   "url": "https://hub.mos.ru/rkp/subs/-/raw/main/wl",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 18,
-  "lastAt": "2027-01-01T16:55:28.673Z"
+  "lastCount": 19,
+  "lastAt": "2027-01-01T18:05:27.139Z"
  }
 ]
