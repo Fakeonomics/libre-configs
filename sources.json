@@ -32,8 +32,8 @@
   "url": "https://sub.vlessfo.ru/vlessforu/working_configs.txt",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 198,
-  "lastAt": "2026-12-31T23:40:27.983Z"
+  "lastCount": 220,
+  "lastAt": "2027-01-01T01:25:28.620Z"
  },
  {
   "id": "vpnparser",
@@ -59,8 +59,8 @@
   "url": "https://v2keys.aeryxvpn.workers.dev/",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 272,
-  "lastAt": "2027-01-01T00:15:28.318Z"
+  "lastCount": 606,
+  "lastAt": "2027-01-01T01:25:28.620Z"
  },
  {
   "id": "freetg-sub-main-layero",
@@ -113,8 +113,8 @@
   "url": "https://whitelist-free-zloy201107.apruxdomain.online/mix.txt",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 434,
-  "lastAt": "2027-01-01T00:15:28.318Z"
+  "lastCount": 428,
+  "lastAt": "2027-01-01T01:25:28.620Z"
  },
  {
   "id": "splatedk-vless",
@@ -122,8 +122,8 @@
   "url": "https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs/heads/main/subscriptions/vless.txt",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 108,
-  "lastAt": "2026-12-31T21:58:13.125Z"
+  "lastCount": 157,
+  "lastAt": "2027-01-01T01:25:28.620Z"
  },
  {
   "id": "splatedk-whitelist",
@@ -131,8 +131,8 @@
   "url": "https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs/heads/main/subscriptions/whitelist.txt",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 1483,
-  "lastAt": "2026-12-31T21:58:13.125Z"
+  "lastCount": 1561,
+  "lastAt": "2027-01-01T01:25:28.620Z"
  },
  {
   "id": "raw-githubusercontent-",
@@ -140,8 +140,8 @@
   "url": "https://raw.githubusercontent.com/iseeyoou26-wq/CryNet-SysTems-VPN-vless/main/subscriptions/vless_all.txt",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 87,
-  "lastAt": "2027-01-01T00:15:28.318Z"
+  "lastCount": 42,
+  "lastAt": "2027-01-01T01:25:28.620Z"
  },
  {
   "id": "hub-mos-ru-2",
