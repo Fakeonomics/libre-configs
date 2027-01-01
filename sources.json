@@ -32,8 +32,8 @@
   "url": "https://sub.vlessfo.ru/vlessforu/working_configs.txt",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 220,
-  "lastAt": "2027-01-01T01:25:28.620Z"
+  "lastCount": 290,
+  "lastAt": "2027-01-01T02:00:28.217Z"
  },
  {
   "id": "vpnparser",
@@ -50,8 +50,8 @@
   "url": "https://gidroksi.fun/free",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 59,
-  "lastAt": "2027-01-01T00:50:27.446Z"
+  "lastCount": 40,
+  "lastAt": "2027-01-01T02:00:28.217Z"
  },
  {
   "id": "v2keys",
@@ -77,8 +77,8 @@
   "url": "https://hub.mos.ru/kfwl/auto/-/raw/main/wl",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 25,
-  "lastAt": "2026-12-31T23:40:27.983Z"
+  "lastCount": 49,
+  "lastAt": "2027-01-01T02:00:28.217Z"
  },
  {
   "id": "svastonov-v2-2",
@@ -95,8 +95,8 @@
   "url": "https://raw.githubusercontent.com/novavpnfree/Nova-vpn/main/happ.txt",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 204,
-  "lastAt": "2026-12-31T21:58:13.125Z"
+  "lastCount": 277,
+  "lastAt": "2027-01-01T02:00:28.217Z"
  },
  {
   "id": "hiddify-subs",
@@ -149,7 +149,7 @@
   "url": "https://hub.mos.ru/rkp/subs/-/raw/main/wl",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 25,
-  "lastAt": "2026-12-31T23:40:27.983Z"
+  "lastCount": 49,
+  "lastAt": "2027-01-01T02:00:28.217Z"
  }
 ]
