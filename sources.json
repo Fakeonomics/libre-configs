@@ -59,8 +59,8 @@
   "url": "https://v2keys.aeryxvpn.workers.dev/",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 180,
-  "lastAt": "2027-01-01T22:10:27.968Z"
+  "lastCount": 220,
+  "lastAt": "2027-01-01T23:20:26.755Z"
  },
  {
   "id": "freetg-sub-main-layero",
@@ -95,8 +95,8 @@
   "url": "https://raw.githubusercontent.com/novavpnfree/Nova-vpn/main/happ.txt",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 181,
-  "lastAt": "2027-01-01T18:05:27.139Z"
+  "lastCount": 166,
+  "lastAt": "2027-01-01T23:20:26.755Z"
  },
  {
   "id": "hiddify-subs",
@@ -113,8 +113,8 @@
   "url": "https://whitelist-free-zloy201107.apruxdomain.online/mix.txt",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 334,
-  "lastAt": "2027-01-01T22:10:27.968Z"
+  "lastCount": 320,
+  "lastAt": "2027-01-01T23:20:26.755Z"
  },
  {
   "id": "splatedk-vless",
@@ -131,8 +131,8 @@
   "url": "https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs/heads/main/subscriptions/whitelist.txt",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 1591,
-  "lastAt": "2027-01-01T19:50:27.639Z"
+  "lastCount": 1560,
+  "lastAt": "2027-01-01T23:20:26.755Z"
  },
  {
   "id": "raw-githubusercontent-",
