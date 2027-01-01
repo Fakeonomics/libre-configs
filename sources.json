@@ -5,8 +5,8 @@
   "url": "https://raw.githubusercontent.com/PizdukMod/PizdukVPN/refs/heads/main/Mixer",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 312,
-  "lastAt": "2027-01-01T16:55:28.673Z"
+  "lastCount": 0,
+  "lastAt": "2027-01-01T21:00:39.415Z"
  },
  {
   "id": "goose",
@@ -50,8 +50,8 @@
   "url": "https://gidroksi.fun/free",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 7,
-  "lastAt": "2027-01-01T19:50:27.639Z"
+  "lastCount": 11,
+  "lastAt": "2027-01-01T21:00:39.415Z"
  },
  {
   "id": "v2keys",
