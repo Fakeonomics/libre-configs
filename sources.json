@@ -32,8 +32,8 @@
   "url": "https://sub.vlessfo.ru/vlessforu/working_configs.txt",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 147,
-  "lastAt": "2027-01-01T22:45:27.837Z"
+  "lastCount": 156,
+  "lastAt": "2027-01-01T23:55:28.330Z"
  },
  {
   "id": "vpnparser",
@@ -50,8 +50,8 @@
   "url": "https://gidroksi.fun/free",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 8,
-  "lastAt": "2027-01-01T22:10:27.968Z"
+  "lastCount": 7,
+  "lastAt": "2027-01-01T23:55:28.330Z"
  },
  {
   "id": "v2keys",
@@ -77,8 +77,8 @@
   "url": "https://hub.mos.ru/kfwl/auto/-/raw/main/wl",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 12,
-  "lastAt": "2027-01-01T22:45:27.837Z"
+  "lastCount": 14,
+  "lastAt": "2027-01-01T23:55:28.330Z"
  },
  {
   "id": "svastonov-v2-2",
@@ -149,7 +149,7 @@
   "url": "https://hub.mos.ru/rkp/subs/-/raw/main/wl",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 12,
-  "lastAt": "2027-01-01T22:45:27.837Z"
+  "lastCount": 14,
+  "lastAt": "2027-01-01T23:55:28.330Z"
  }
 ]
