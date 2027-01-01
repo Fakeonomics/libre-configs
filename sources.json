@@ -32,8 +32,8 @@
   "url": "https://sub.vlessfo.ru/vlessforu/working_configs.txt",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 159,
-  "lastAt": "2027-01-01T18:05:27.139Z"
+  "lastCount": 157,
+  "lastAt": "2027-01-01T18:40:28.501Z"
  },
  {
   "id": "vpnparser",
@@ -50,8 +50,8 @@
   "url": "https://gidroksi.fun/free",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 6,
-  "lastAt": "2027-01-01T17:30:28.748Z"
+  "lastCount": 4,
+  "lastAt": "2027-01-01T18:40:28.501Z"
  },
  {
   "id": "v2keys",
@@ -59,8 +59,8 @@
   "url": "https://v2keys.aeryxvpn.workers.dev/",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 172,
-  "lastAt": "2027-01-01T17:30:28.748Z"
+  "lastCount": 174,
+  "lastAt": "2027-01-01T18:40:28.501Z"
  },
  {
   "id": "freetg-sub-main-layero",
@@ -140,8 +140,8 @@
   "url": "https://raw.githubusercontent.com/iseeyoou26-wq/CryNet-SysTems-VPN-vless/main/subscriptions/vless_all.txt",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 7,
-  "lastAt": "2027-01-01T17:30:28.748Z"
+  "lastCount": 6,
+  "lastAt": "2027-01-01T18:40:28.501Z"
  },
  {
   "id": "hub-mos-ru-2",
