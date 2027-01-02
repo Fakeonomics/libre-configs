@@ -50,8 +50,8 @@
   "url": "https://gidroksi.fun/free",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 9,
-  "lastAt": "2027-01-02T01:40:27.960Z"
+  "lastCount": 13,
+  "lastAt": "2027-01-02T02:50:29.112Z"
  },
  {
   "id": "v2keys",
@@ -86,8 +86,8 @@
   "url": "https://raw.githubusercontent.com/Svastonov1488/V2-2.0/main/output/subscription.txt",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 16,
-  "lastAt": "2027-01-01T16:55:28.673Z"
+  "lastCount": 6,
+  "lastAt": "2027-01-02T02:50:29.112Z"
  },
  {
   "id": "novavpn",
@@ -122,8 +122,8 @@
   "url": "https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs/heads/main/subscriptions/vless.txt",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 34,
-  "lastAt": "2027-01-01T19:50:27.639Z"
+  "lastCount": 88,
+  "lastAt": "2027-01-02T02:50:29.112Z"
  },
  {
   "id": "splatedk-whitelist",
@@ -131,8 +131,8 @@
   "url": "https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs/heads/main/subscriptions/whitelist.txt",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 1560,
-  "lastAt": "2027-01-01T23:20:26.755Z"
+  "lastCount": 1592,
+  "lastAt": "2027-01-02T02:50:29.112Z"
  },
  {
   "id": "raw-githubusercontent-",
