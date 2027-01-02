@@ -41,8 +41,8 @@
   "url": "https://raw.githubusercontent.com/h84509253-netizen/vpnparser/main/all_base64.txt",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 0,
-  "lastAt": "2027-01-02T05:40:32.496Z"
+  "lastCount": 164,
+  "lastAt": "2027-01-02T06:15:28.113Z"
  },
  {
   "id": "gidroksi",
@@ -59,8 +59,8 @@
   "url": "https://v2keys.aeryxvpn.workers.dev/",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 332,
-  "lastAt": "2027-01-02T05:40:32.496Z"
+  "lastCount": 306,
+  "lastAt": "2027-01-02T06:15:28.113Z"
  },
  {
   "id": "freetg-sub-main-layero",
@@ -113,8 +113,8 @@
   "url": "https://whitelist-free-zloy201107.apruxdomain.online/mix.txt",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 385,
-  "lastAt": "2027-01-02T05:05:27.796Z"
+  "lastCount": 371,
+  "lastAt": "2027-01-02T06:15:28.113Z"
  },
  {
   "id": "splatedk-vless",
@@ -122,8 +122,8 @@
   "url": "https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs/heads/main/subscriptions/vless.txt",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 88,
-  "lastAt": "2027-01-02T02:50:29.112Z"
+  "lastCount": 63,
+  "lastAt": "2027-01-02T06:15:28.113Z"
  },
  {
   "id": "splatedk-whitelist",
@@ -131,8 +131,8 @@
   "url": "https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs/heads/main/subscriptions/whitelist.txt",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 1592,
-  "lastAt": "2027-01-02T02:50:29.112Z"
+  "lastCount": 1578,
+  "lastAt": "2027-01-02T06:15:28.113Z"
  },
  {
   "id": "raw-githubusercontent-",
