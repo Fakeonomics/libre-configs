@@ -59,8 +59,8 @@
   "url": "https://v2keys.aeryxvpn.workers.dev/",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 316,
-  "lastAt": "2027-01-02T07:25:29.836Z"
+  "lastCount": 292,
+  "lastAt": "2027-01-02T08:35:27.293Z"
  },
  {
   "id": "freetg-sub-main-layero",
@@ -86,8 +86,8 @@
   "url": "https://raw.githubusercontent.com/Svastonov1488/V2-2.0/main/output/subscription.txt",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 6,
-  "lastAt": "2027-01-02T02:50:29.112Z"
+  "lastCount": 16,
+  "lastAt": "2027-01-02T08:35:27.293Z"
  },
  {
   "id": "novavpn",
@@ -113,8 +113,8 @@
   "url": "https://whitelist-free-zloy201107.apruxdomain.online/mix.txt",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 378,
-  "lastAt": "2027-01-02T07:25:29.836Z"
+  "lastCount": 363,
+  "lastAt": "2027-01-02T08:35:27.293Z"
  },
  {
   "id": "splatedk-vless",
