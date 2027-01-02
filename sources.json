@@ -5,8 +5,8 @@
   "url": "https://raw.githubusercontent.com/PizdukMod/PizdukVPN/refs/heads/main/Mixer",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 312,
-  "lastAt": "2027-01-01T21:35:28.346Z"
+  "lastCount": 336,
+  "lastAt": "2027-01-02T04:30:28.085Z"
  },
  {
   "id": "goose",
@@ -32,8 +32,8 @@
   "url": "https://sub.vlessfo.ru/vlessforu/working_configs.txt",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 179,
-  "lastAt": "2027-01-02T03:25:33.328Z"
+  "lastCount": 184,
+  "lastAt": "2027-01-02T04:30:28.085Z"
  },
  {
   "id": "vpnparser",
@@ -50,8 +50,8 @@
   "url": "https://gidroksi.fun/free",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 13,
-  "lastAt": "2027-01-02T02:50:29.112Z"
+  "lastCount": 11,
+  "lastAt": "2027-01-02T04:30:28.085Z"
  },
  {
   "id": "v2keys",
@@ -59,8 +59,8 @@
   "url": "https://v2keys.aeryxvpn.workers.dev/",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 330,
-  "lastAt": "2027-01-02T03:25:33.328Z"
+  "lastCount": 324,
+  "lastAt": "2027-01-02T04:30:28.085Z"
  },
  {
   "id": "freetg-sub-main-layero",
@@ -68,8 +68,8 @@
   "url": "https://freetg-sub-main.layero.app/subs/wl.txt",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 0,
-  "lastAt": "2027-01-02T03:25:33.328Z"
+  "lastCount": 37,
+  "lastAt": "2027-01-02T04:30:28.085Z"
  },
  {
   "id": "hub-mos-ru",
@@ -113,8 +113,8 @@
   "url": "https://whitelist-free-zloy201107.apruxdomain.online/mix.txt",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 418,
-  "lastAt": "2027-01-02T03:25:33.328Z"
+  "lastCount": 411,
+  "lastAt": "2027-01-02T04:30:28.085Z"
  },
  {
   "id": "splatedk-vless",
@@ -140,8 +140,8 @@
   "url": "https://raw.githubusercontent.com/iseeyoou26-wq/CryNet-SysTems-VPN-vless/main/subscriptions/vless_all.txt",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 12,
-  "lastAt": "2027-01-02T03:25:33.328Z"
+  "lastCount": 15,
+  "lastAt": "2027-01-02T04:30:28.085Z"
  },
  {
   "id": "hub-mos-ru-2",
