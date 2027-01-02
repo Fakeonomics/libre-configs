@@ -32,8 +32,8 @@
   "url": "https://sub.vlessfo.ru/vlessforu/working_configs.txt",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 184,
-  "lastAt": "2027-01-02T04:30:28.085Z"
+  "lastCount": 172,
+  "lastAt": "2027-01-02T06:50:26.644Z"
  },
  {
   "id": "vpnparser",
@@ -50,8 +50,8 @@
   "url": "https://gidroksi.fun/free",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 11,
-  "lastAt": "2027-01-02T04:30:28.085Z"
+  "lastCount": 10,
+  "lastAt": "2027-01-02T06:50:26.644Z"
  },
  {
   "id": "v2keys",
@@ -140,8 +140,8 @@
   "url": "https://raw.githubusercontent.com/iseeyoou26-wq/CryNet-SysTems-VPN-vless/main/subscriptions/vless_all.txt",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 12,
-  "lastAt": "2027-01-02T05:40:32.496Z"
+  "lastCount": 27,
+  "lastAt": "2027-01-02T06:50:26.644Z"
  },
  {
   "id": "hub-mos-ru-2",
