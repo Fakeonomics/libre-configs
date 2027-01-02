@@ -32,8 +32,8 @@
   "url": "https://sub.vlessfo.ru/vlessforu/working_configs.txt",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 166,
-  "lastAt": "2027-01-02T11:25:28.255Z"
+  "lastCount": 167,
+  "lastAt": "2027-01-02T12:35:27.207Z"
  },
  {
   "id": "vpnparser",
@@ -50,8 +50,8 @@
   "url": "https://gidroksi.fun/free",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 5,
-  "lastAt": "2027-01-02T11:25:28.255Z"
+  "lastCount": 6,
+  "lastAt": "2027-01-02T12:35:27.207Z"
  },
  {
   "id": "v2keys",
@@ -59,8 +59,8 @@
   "url": "https://v2keys.aeryxvpn.workers.dev/",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 274,
-  "lastAt": "2027-01-02T11:25:28.255Z"
+  "lastCount": 264,
+  "lastAt": "2027-01-02T12:35:27.207Z"
  },
  {
   "id": "freetg-sub-main-layero",
@@ -77,8 +77,8 @@
   "url": "https://hub.mos.ru/kfwl/auto/-/raw/main/wl",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 34,
-  "lastAt": "2027-01-02T10:15:28.000Z"
+  "lastCount": 21,
+  "lastAt": "2027-01-02T12:35:27.207Z"
  },
  {
   "id": "svastonov-v2-2",
@@ -95,8 +95,8 @@
   "url": "https://raw.githubusercontent.com/novavpnfree/Nova-vpn/main/happ.txt",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 213,
-  "lastAt": "2027-01-02T05:05:27.796Z"
+  "lastCount": 199,
+  "lastAt": "2027-01-02T12:35:27.207Z"
  },
  {
   "id": "hiddify-subs",
@@ -113,8 +113,8 @@
   "url": "https://whitelist-free-zloy201107.apruxdomain.online/mix.txt",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 349,
-  "lastAt": "2027-01-02T11:25:28.255Z"
+  "lastCount": 306,
+  "lastAt": "2027-01-02T12:35:27.207Z"
  },
  {
   "id": "splatedk-vless",
@@ -140,8 +140,8 @@
   "url": "https://raw.githubusercontent.com/iseeyoou26-wq/CryNet-SysTems-VPN-vless/main/subscriptions/vless_all.txt",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 22,
-  "lastAt": "2027-01-02T10:50:28.338Z"
+  "lastCount": 23,
+  "lastAt": "2027-01-02T12:35:27.207Z"
  },
  {
   "id": "hub-mos-ru-2",
@@ -149,7 +149,7 @@
   "url": "https://hub.mos.ru/rkp/subs/-/raw/main/wl",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 34,
-  "lastAt": "2027-01-02T10:15:28.000Z"
+  "lastCount": 21,
+  "lastAt": "2027-01-02T12:35:27.207Z"
  }
 ]
