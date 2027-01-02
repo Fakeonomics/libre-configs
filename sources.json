@@ -32,8 +32,8 @@
   "url": "https://sub.vlessfo.ru/vlessforu/working_configs.txt",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 162,
-  "lastAt": "2027-01-02T10:15:28.000Z"
+  "lastCount": 166,
+  "lastAt": "2027-01-02T11:25:28.255Z"
  },
  {
   "id": "vpnparser",
@@ -50,8 +50,8 @@
   "url": "https://gidroksi.fun/free",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 7,
-  "lastAt": "2027-01-02T10:15:28.000Z"
+  "lastCount": 5,
+  "lastAt": "2027-01-02T11:25:28.255Z"
  },
  {
   "id": "v2keys",
@@ -59,8 +59,8 @@
   "url": "https://v2keys.aeryxvpn.workers.dev/",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 290,
-  "lastAt": "2027-01-02T10:15:28.000Z"
+  "lastCount": 274,
+  "lastAt": "2027-01-02T11:25:28.255Z"
  },
  {
   "id": "freetg-sub-main-layero",
@@ -113,8 +113,8 @@
   "url": "https://whitelist-free-zloy201107.apruxdomain.online/mix.txt",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 351,
-  "lastAt": "2027-01-02T10:15:28.000Z"
+  "lastCount": 349,
+  "lastAt": "2027-01-02T11:25:28.255Z"
  },
  {
   "id": "splatedk-vless",
