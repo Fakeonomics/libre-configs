@@ -77,8 +77,8 @@
   "url": "https://hub.mos.ru/kfwl/auto/-/raw/main/wl",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 28,
-  "lastAt": "2027-01-02T02:15:28.993Z"
+  "lastCount": 19,
+  "lastAt": "2027-01-02T05:05:27.796Z"
  },
  {
   "id": "svastonov-v2-2",
@@ -95,8 +95,8 @@
   "url": "https://raw.githubusercontent.com/novavpnfree/Nova-vpn/main/happ.txt",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 166,
-  "lastAt": "2027-01-01T23:20:26.755Z"
+  "lastCount": 213,
+  "lastAt": "2027-01-02T05:05:27.796Z"
  },
  {
   "id": "hiddify-subs",
@@ -113,8 +113,8 @@
   "url": "https://whitelist-free-zloy201107.apruxdomain.online/mix.txt",
   "tier": "anchor",
   "enabled": 1,
-  "lastCount": 411,
-  "lastAt": "2027-01-02T04:30:28.085Z"
+  "lastCount": 385,
+  "lastAt": "2027-01-02T05:05:27.796Z"
  },
  {
   "id": "splatedk-vless",
@@ -149,7 +149,7 @@
   "url": "https://hub.mos.ru/rkp/subs/-/raw/main/wl",
   "tier": "both",
   "enabled": 1,
-  "lastCount": 28,
-  "lastAt": "2027-01-02T02:15:28.993Z"
+  "lastCount": 19,
+  "lastAt": "2027-01-02T05:05:27.796Z"
  }
 ]
